@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-30T11:29:54",
-  "description": "ChMate 0.8.10.191 devとHaiagaru 1.56.1用。簡易ステータスバーに携帯データ通信の世代（4G・5Gなど）を表示します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/56930dcd5c04109918c95f6a7b5d7ee733e33292/chmate-restore-tabs/1.3.94/4.mpp",
+  "created_at": "2026-11-30T22:25:58",
+  "description": "ChMate 0.8.10.191 devとHaiagaru 1.56.1用。簡易ステータスバーにLTEマークと携帯データ通信の世代（4G・5Gなど）を併記します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/6ea438f334fda0a266dd66e59dbc304f3c0f4fb9/chmate-restore-tabs/1.3.95/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/56930dcd5c04109918c95f6a7b5d7ee733e33292/chmate-restore-tabs/1.3.94",
-  "version": "1.3.94"
+  "page_url": "https://github.com/takanawamenntai/a/tree/6ea438f334fda0a266dd66e59dbc304f3c0f4fb9/chmate-restore-tabs/1.3.95",
+  "version": "1.3.95"
 }
