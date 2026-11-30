@@ -1,0 +1,58 @@
+name: Distribute StreamClock watch.30
+on:
+  push:
+    branches: [distribution/watch30-shorts]
+    paths: ['.github/workflows/distribute-watch30.yml']
+permissions:
+  contents: write
+jobs:
+  distribute:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify release bytes and publish the public feed
+        run: |
+          set -euo pipefail
+          sha256sum --check <<'SUMS'
+          e1bfea0428f2c429d7fa08d8b623c79d186e16c08284b573a345dc96bccc7d25  1.mpp
+          3f285d060dcab2b8e50519e6d856f5c58afde07676f607f80edf5da1297c5263  2.mpp
+          SUMS
+          stage="$(mktemp -d)"
+          cp 1.mpp 2.mpp "$stage/"
+          git fetch origin main
+          git switch -c publish-watch30 origin/main
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          assert all(json.loads(Path(name + ".json").read_text())["version"] == "1.0.0-dev.79-watch.29"
+                     for name in ("1", "2", "2-urv"))
+          PY
+          gh release upload x "$stage/1.mpp" "$stage/2.mpp" --clobber --repo "$GITHUB_REPOSITORY"
+          gh release download x --repo "$GITHUB_REPOSITORY" --pattern '1.mpp' --pattern '2.mpp' --dir "$stage/readback"
+          for asset in 1.mpp 2.mpp; do
+            cmp "$stage/$asset" "$stage/readback/$asset"
+            cp "$stage/$asset" "$asset"
+          done
+          python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          for name, asset in (("1", "1"), ("2", "2"), ("2-urv", "2")):
+              path = Path(name + ".json")
+              data = json.loads(path.read_text())
+              data.update(version="1.0.0-dev.79-watch.30",
+                          created_at=datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0).isoformat(),
+                          description="Morphe 2.5.0-dev.5のShorts先頭再生・画質優先に対応。",
+                          download_url=f"https://github.com/takanawamenntai/a/releases/download/x/{asset}.mpp",
+                          signature_download_url="")
+              path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+          PY
+          git add 1.mpp 2.mpp 1.json 2.json 2-urv.json
+          git -c user.name=streamclock-sync -c user.email=sync@users.noreply.github.com commit -m 'Publish StreamClock watch.30 Morphe Shorts compatibility'
+          git push origin HEAD:main
+          git fetch origin main
+          for name in 1.mpp 2.mpp 1.json 2.json 2-urv.json; do
+            git show "origin/main:$name" | cmp "$name" -
+          done
