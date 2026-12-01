@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T22:10:33",
-  "description": "スレ本文の video.twimg.com 直リンクを動画サムネ生成の対象に追加。一括読み込みは元ファイルとサムネが保存済みの項目をスキップ。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/de793a2b1ba971a6f804a4e01b497c65046d3bc4/chmate-restore-tabs/1.4.20/4.mpp",
+  "created_at": "2026-12-01T22:34:17",
+  "description": "メディアの取得間隔をホストごとに調整し、HTTP 429の待機時間に従って再試行。画像取得のタイムアウトも延長。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/12be25677a52f2271555f005a134ca3426b48ceb/chmate-restore-tabs/1.4.21/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/de793a2b1ba971a6f804a4e01b497c65046d3bc4/chmate-restore-tabs/1.4.20",
-  "version": "1.4.20"
+  "page_url": "https://github.com/takanawamenntai/a/tree/12be25677a52f2271555f005a134ca3426b48ceb/chmate-restore-tabs/1.4.21",
+  "version": "1.4.21"
 }
