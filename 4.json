@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T12:33:27",
-  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。動画保存後にサムネ生成を自動で開始し、同じJPEGをギャラリーで再利用します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/13f913641dfae1d3d85a405eddbb4bc242dae904/chmate-restore-tabs/1.4.15/4.mpp",
+  "created_at": "2026-12-01T12:49:58",
+  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。スレ内表示用の動画サムネ生成を板巡回の待ち行列より優先します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/e71c1ce1613e18c32efab16b503c4424bc748227/chmate-restore-tabs/1.4.16/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/13f913641dfae1d3d85a405eddbb4bc242dae904/chmate-restore-tabs/1.4.15",
-  "version": "1.4.15"
+  "page_url": "https://github.com/takanawamenntai/a/tree/e71c1ce1613e18c32efab16b503c4424bc748227/chmate-restore-tabs/1.4.16",
+  "version": "1.4.16"
 }
