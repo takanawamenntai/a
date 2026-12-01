@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T09:16:22",
-  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。本文とギャラリーで画像を共有し、ギャラリーに取得済み容量を表示。動画の再開で受信が進む間は続けます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/a50b25a3b640b49edc8994da526d956ffd760247/chmate-restore-tabs/1.4.7/4.mpp",
+  "created_at": "2026-12-01T10:19:51",
+  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。板タブの長押しから板内のDATと対応メディアをバックグラウンドで取得できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/333c390f74296b5385c16558fca9ab5e4285e3ec/chmate-restore-tabs/1.4.8/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/a50b25a3b640b49edc8994da526d956ffd760247/chmate-restore-tabs/1.4.7",
-  "version": "1.4.7"
+  "page_url": "https://github.com/takanawamenntai/a/tree/333c390f74296b5385c16558fca9ab5e4285e3ec/chmate-restore-tabs/1.4.8",
+  "version": "1.4.8"
 }
