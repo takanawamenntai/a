@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T04:43:37",
-  "description": "ChMate 0.8.10.191 devとHaiagaru 1.56.1用。個別に有効化できる動画サムネイル診断パッチを追加しました。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/155ca5c2f71196bd190a749f6ffa5477ad75844b/chmate-restore-tabs/1.4.1/4.mpp",
+  "created_at": "2026-12-01T06:53:07",
+  "description": "ChMate 0.8.10.191 devとHaiagaru 1.56.1用。動画のHTTP応答が途中で切れた場合は範囲取得で再試行します。保存結果とサムネイル表示結果を区別します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/69b195978d62ba32cf26dbb73d163004ab743e3b/chmate-restore-tabs/1.4.2/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/155ca5c2f71196bd190a749f6ffa5477ad75844b/chmate-restore-tabs/1.4.1",
-  "version": "1.4.1"
+  "page_url": "https://github.com/takanawamenntai/a/tree/69b195978d62ba32cf26dbb73d163004ab743e3b/chmate-restore-tabs/1.4.2",
+  "version": "1.4.2"
 }
