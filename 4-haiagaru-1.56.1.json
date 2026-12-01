@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T02:30:52",
-  "description": "ChMate 0.8.10.191 devとHaiagaru 1.56.1用。保存済み動画から本文サムネイルを生成できるようデコーダーへの渡し方を修正。アルバムは現在のページ全体を先読みします。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/1e42cea77a3bca94f698ffb83dd0160df62e57e0/chmate-restore-tabs/1.3.99/4.mpp",
+  "created_at": "2026-12-01T03:39:10",
+  "description": "ChMate 0.8.10.191 devとHaiagaru 1.56.1用。メディア一覧をすべて・画像・動画で切り替え、元画像を開いて左右スワイプで移動できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/cff3489dfa10b0466bcc6880e7153ac7295ccd3d/chmate-restore-tabs/1.4.0/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/1e42cea77a3bca94f698ffb83dd0160df62e57e0/chmate-restore-tabs/1.3.99",
-  "version": "1.3.99"
+  "page_url": "https://github.com/takanawamenntai/a/tree/cff3489dfa10b0466bcc6880e7153ac7295ccd3d/chmate-restore-tabs/1.4.0",
+  "version": "1.4.0"
 }
