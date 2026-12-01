@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T23:19:44",
-  "description": "一括取得中も保存済みサムネを表示し、画像・動画のサムネ生成が終わった項目からギャラリーに反映。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/93dd2d18334b954daa63ca805c31162e33c708ea/chmate-restore-tabs/1.4.22/4.mpp",
+  "created_at": "2026-12-01T23:44:53",
+  "description": "サイズ不明の画像の早期打ち切りを廃止し、汎用Content-Typeの画像もデコード。動画取得の重複再試行を削減。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/6bed3572009a0fc8d845d3a2fcb73dc6021486c4/chmate-restore-tabs/1.4.23/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/93dd2d18334b954daa63ca805c31162e33c708ea/chmate-restore-tabs/1.4.22",
-  "version": "1.4.22"
+  "page_url": "https://github.com/takanawamenntai/a/tree/6bed3572009a0fc8d845d3a2fcb73dc6021486c4/chmate-restore-tabs/1.4.23",
+  "version": "1.4.23"
 }
