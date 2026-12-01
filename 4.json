@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T12:02:22",
-  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。板の自動取得でレス数が変わらない取得済みDATをスキップし、失敗した画像・動画だけを別に再試行します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/d4d54b440bdb6c9a2951c94690a843b9330045f1/chmate-restore-tabs/1.4.10/4.mpp",
+  "created_at": "2026-12-01T12:09:22",
+  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。Catbox動画の取得にブラウザ互換のHTTP User-Agentを使います。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/ca4d55f318589a39b84588e895582b6589d697fe/chmate-restore-tabs/1.4.11/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/d4d54b440bdb6c9a2951c94690a843b9330045f1/chmate-restore-tabs/1.4.10",
-  "version": "1.4.10"
+  "page_url": "https://github.com/takanawamenntai/a/tree/ca4d55f318589a39b84588e895582b6589d697fe/chmate-restore-tabs/1.4.11",
+  "version": "1.4.11"
 }
