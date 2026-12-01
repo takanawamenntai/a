@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T08:29:31",
-  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。画像の原画を保存して再利用し、スレ本文とギャラリーから動画を再生前に取得します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/abccf56a824342b99fbab6388974ffcccfdf31af/chmate-restore-tabs/1.4.5/4.mpp",
+  "created_at": "2026-12-01T08:52:22",
+  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。スレ別キャッシュ保持と10 GB上限。動画の取得を再試行し、対応するサーバーでは途中から再開します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/e8c26d822286ac19abffbf97633dffef3b369213/chmate-restore-tabs/1.4.6/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/abccf56a824342b99fbab6388974ffcccfdf31af/chmate-restore-tabs/1.4.5",
-  "version": "1.4.5"
+  "page_url": "https://github.com/takanawamenntai/a/tree/e8c26d822286ac19abffbf97633dffef3b369213/chmate-restore-tabs/1.4.6",
+  "version": "1.4.6"
 }
