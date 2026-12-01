@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T10:27:14",
-  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。オンにした板の自動取得をバックグラウンドで継続し、端末の再起動後に再開します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2c527c494d07e7402106c256e1e14777c45825ef/chmate-restore-tabs/1.4.9/4.mpp",
+  "created_at": "2026-12-01T12:02:22",
+  "description": "ChMate 0.8.10.191 dev／Haiagaru 1.56.1向け。板の自動取得でレス数が変わらない取得済みDATをスキップし、失敗した画像・動画だけを別に再試行します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/d4d54b440bdb6c9a2951c94690a843b9330045f1/chmate-restore-tabs/1.4.10/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/2c527c494d07e7402106c256e1e14777c45825ef/chmate-restore-tabs/1.4.9",
-  "version": "1.4.9"
+  "page_url": "https://github.com/takanawamenntai/a/tree/d4d54b440bdb6c9a2951c94690a843b9330045f1/chmate-restore-tabs/1.4.10",
+  "version": "1.4.10"
 }
