@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-01T22:34:17",
-  "description": "メディアの取得間隔をホストごとに調整し、HTTP 429の待機時間に従って再試行。画像取得のタイムアウトも延長。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/12be25677a52f2271555f005a134ca3426b48ceb/chmate-restore-tabs/1.4.21/4.mpp",
+  "created_at": "2026-12-01T23:19:44",
+  "description": "一括取得中も保存済みサムネを表示し、画像・動画のサムネ生成が終わった項目からギャラリーに反映。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/93dd2d18334b954daa63ca805c31162e33c708ea/chmate-restore-tabs/1.4.22/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/12be25677a52f2271555f005a134ca3426b48ceb/chmate-restore-tabs/1.4.21",
-  "version": "1.4.21"
+  "page_url": "https://github.com/takanawamenntai/a/tree/93dd2d18334b954daa63ca805c31162e33c708ea/chmate-restore-tabs/1.4.22",
+  "version": "1.4.22"
 }
