@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T05:08:24",
-  "description": "重複する動画枠を保存済み動画の4コマ静止画に置換。ギャラリーを閉じると左隣のタブへ移動。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/bb147b569317fedfdffa7063886882e996586dbc/chmate-restore-tabs/1.4.30/4.mpp",
+  "created_at": "2026-12-02T06:11:05",
+  "description": "スレのタブメニューから、閉じるスレをチェックボックスで複数選択できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/98500c10d77d8c9918931e9d33b1e1dddfa01e5d/chmate-restore-tabs/1.4.31/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/bb147b569317fedfdffa7063886882e996586dbc/chmate-restore-tabs/1.4.30",
-  "version": "1.4.30"
+  "page_url": "https://github.com/takanawamenntai/a/tree/98500c10d77d8c9918931e9d33b1e1dddfa01e5d/chmate-restore-tabs/1.4.31",
+  "version": "1.4.31"
 }
