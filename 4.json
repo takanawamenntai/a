@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T06:54:35",
-  "description": "右上メニューから複数スレ選択を開始し、上部タブを直接選んで閉じられます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/e4b912f809750871c35f749676ec3e4ad927fc02/chmate-restore-tabs/1.4.37/4.mpp",
+  "created_at": "2026-12-02T11:56:24",
+  "description": "複数スレ選択のメニュー追加で起動時に発生する VerifyError を修正。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/abb8f0d0832a13eda0eabbda54d853956149adde/chmate-restore-tabs/1.4.38/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/e4b912f809750871c35f749676ec3e4ad927fc02/chmate-restore-tabs/1.4.37",
-  "version": "1.4.37"
+  "page_url": "https://github.com/takanawamenntai/a/tree/abb8f0d0832a13eda0eabbda54d853956149adde/chmate-restore-tabs/1.4.38",
+  "version": "1.4.38"
 }
