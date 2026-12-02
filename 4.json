@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T13:14:34",
-  "description": "キャッシュ整理中にスレ本文の描画が止まる原因となったロック待ちを修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/09f317bf813c688044530254d7e7368f06dd37ff/chmate-restore-tabs/1.4.40/4.mpp",
+  "created_at": "2026-12-02T21:28:52",
+  "description": "再読み込みで新着が返らない場合も、保存済みDATが画面より進んでいれば本文へ反映。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/5317e01ec9268d3e348f117e451cc35e08a6688d/chmate-restore-tabs/1.4.41/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/09f317bf813c688044530254d7e7368f06dd37ff/chmate-restore-tabs/1.4.40",
-  "version": "1.4.40"
+  "page_url": "https://github.com/takanawamenntai/a/tree/5317e01ec9268d3e348f117e451cc35e08a6688d/chmate-restore-tabs/1.4.41",
+  "version": "1.4.41"
 }
