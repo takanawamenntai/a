@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T00:45:08",
-  "description": "Xの動画と公式サムネを動画IDで対応付けて本文に表示し、MP4を本文から取得キューへ追加。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/090078414b824542a79f7a4347b45d6e8ae7501b/chmate-restore-tabs/1.4.25/4.mpp",
+  "created_at": "2026-12-02T00:51:28",
+  "description": "本文から要求された動画のダウンロードを、通常の先読み待ち行列より優先します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/9f72fc983501c6988dec26cb14ced07223df3213/chmate-restore-tabs/1.4.26/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/090078414b824542a79f7a4347b45d6e8ae7501b/chmate-restore-tabs/1.4.25",
-  "version": "1.4.25"
+  "page_url": "https://github.com/takanawamenntai/a/tree/9f72fc983501c6988dec26cb14ced07223df3213/chmate-restore-tabs/1.4.26",
+  "version": "1.4.26"
 }
