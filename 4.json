@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T06:43:05",
-  "description": "ギャラリー画像のダブルタップ拡大幅を設定可能に。初期値は＋1倍ずつ、上限は9倍。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/72bb5581c4606e782fcaa0b925f2a9eb360af2e0/chmate-restore-tabs/1.4.35/4.mpp",
+  "created_at": "2026-12-02T06:49:32",
+  "description": "「アルバム（メディア一覧）」を長押ししてギャラリーの拡大幅設定を開けます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/6e2eecf5825fbd403e4df31d7060a6bb387bc7c4/chmate-restore-tabs/1.4.36/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/72bb5581c4606e782fcaa0b925f2a9eb360af2e0/chmate-restore-tabs/1.4.35",
-  "version": "1.4.35"
+  "page_url": "https://github.com/takanawamenntai/a/tree/6e2eecf5825fbd403e4df31d7060a6bb387bc7c4/chmate-restore-tabs/1.4.36",
+  "version": "1.4.36"
 }
