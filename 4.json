@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T21:56:43",
-  "description": "複数スレ選択モードで、タブの1回のタップが二重処理される問題を修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/f82c0c3400c28c8d747005776ace402f0a40cff6/chmate-restore-tabs/1.4.43/4.mpp",
+  "created_at": "2026-12-02T22:06:28",
+  "description": "NGワードグループで正規表現を複数行で一括登録。にじクアドラ候補9式を3カテゴリで収録。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/0fae4a78a6c313807f125f32b90129ad83b26001/chmate-restore-tabs/1.4.44/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/f82c0c3400c28c8d747005776ace402f0a40cff6/chmate-restore-tabs/1.4.43",
-  "version": "1.4.43"
+  "page_url": "https://github.com/takanawamenntai/a/tree/0fae4a78a6c313807f125f32b90129ad83b26001/chmate-restore-tabs/1.4.44",
+  "version": "1.4.44"
 }
