@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T10:18:57",
-  "description": "スレタブ複数選択中、選択色を各タブに個別反映。タップ時のタブ欄の再読み込みを廃止。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/b7c79f684c5d4b0ecf2adb9f3936adfe68efd44a/chmate-restore-tabs/1.4.52/4.mpp",
+  "created_at": "2026-12-03T10:38:03",
+  "description": "本文と一覧で動画の隣に4分割画像を表示し、画像タップは静止画で開く。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/0b38dee26bb205ad30a87d744921b681484ae5a2/chmate-restore-tabs/1.4.53/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/b7c79f684c5d4b0ecf2adb9f3936adfe68efd44a/chmate-restore-tabs/1.4.52",
-  "version": "1.4.52"
+  "page_url": "https://github.com/takanawamenntai/a/tree/0b38dee26bb205ad30a87d744921b681484ae5a2/chmate-restore-tabs/1.4.53",
+  "version": "1.4.53"
 }
