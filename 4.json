@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T09:22:52",
-  "description": "古い404の削除記録を見直し、一定時間後に再取得できるよう修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/3ff83706daf6bcedb5783967c69dd3f9ccd43e0c/chmate-restore-tabs/1.4.48/4.mpp",
+  "created_at": "2026-12-03T09:32:22",
+  "description": "4分割プレビューから未取得の動画を取得キューへ送り、同じ動画URLの重複タイルを抑制。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/bff51f64a5801ece812653d7e92c74dc86cc39bb/chmate-restore-tabs/1.4.49/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/3ff83706daf6bcedb5783967c69dd3f9ccd43e0c/chmate-restore-tabs/1.4.48",
-  "version": "1.4.48"
+  "page_url": "https://github.com/takanawamenntai/a/tree/bff51f64a5801ece812653d7e92c74dc86cc39bb/chmate-restore-tabs/1.4.49",
+  "version": "1.4.49"
 }
