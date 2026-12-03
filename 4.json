@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T12:54:14",
-  "description": "スレ描画時の添付判定を再利用し、保存画像のファイル確認をバックグラウンド化。サムネイル完成時は再描画。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/a76cf904e3d9c7c02f077e6807e890958623fd27/chmate-restore-tabs/1.4.57/4.mpp",
+  "created_at": "2026-12-03T13:00:57",
+  "description": "複数スレ選択のタップ、スレ判定、選択件数を記録する診断を追加。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/aacba0ceb0db7a0a50836ae5d6e8190d68368240/chmate-restore-tabs/1.4.58/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/a76cf904e3d9c7c02f077e6807e890958623fd27/chmate-restore-tabs/1.4.57",
-  "version": "1.4.57"
+  "page_url": "https://github.com/takanawamenntai/a/tree/aacba0ceb0db7a0a50836ae5d6e8190d68368240/chmate-restore-tabs/1.4.58",
+  "version": "1.4.58"
 }
