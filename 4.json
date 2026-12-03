@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T11:52:12",
-  "description": "上部スレタブの複数選択を修正し、スクロール中の動画サムネイル加工をバックグラウンド化。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/4ba5c15493fd5e5ea1cbba6dd6d693a42204cb53/chmate-restore-tabs/1.4.54/4.mpp",
+  "created_at": "2026-12-03T12:03:25",
+  "description": "スクロール診断ログを追加。遅いフレームと動画の表示更新時間を端末に保存できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/e078f10de558fdbe4be8e6f5dfc68d71ee98a9dc/chmate-restore-tabs/1.4.55/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/4ba5c15493fd5e5ea1cbba6dd6d693a42204cb53/chmate-restore-tabs/1.4.54",
-  "version": "1.4.54"
+  "page_url": "https://github.com/takanawamenntai/a/tree/e078f10de558fdbe4be8e6f5dfc68d71ee98a9dc/chmate-restore-tabs/1.4.55",
+  "version": "1.4.55"
 }
