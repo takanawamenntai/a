@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T13:25:28",
-  "description": "上部の複数スレ選択を修正。タップを一度だけ処理し、未読み込みのスレタブも選択できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/fd14eeac7b609075106d050b38fcc94303ed7750/chmate-restore-tabs/1.4.59/4.mpp",
+  "created_at": "2026-12-03T13:50:12",
+  "description": "スレ画像ポップアップとギャラリーで拡大幅を共通化し、連鎖あぼーんから元のNGの名称を取得。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/154501da17a079a1b00b540d190a15eee114fdd7/chmate-restore-tabs/1.4.60/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/fd14eeac7b609075106d050b38fcc94303ed7750/chmate-restore-tabs/1.4.59",
-  "version": "1.4.59"
+  "page_url": "https://github.com/takanawamenntai/a/tree/154501da17a079a1b00b540d190a15eee114fdd7/chmate-restore-tabs/1.4.60",
+  "version": "1.4.60"
 }
