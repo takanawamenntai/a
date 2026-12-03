@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T09:55:59",
-  "description": "同じレス内で動画本体と重複する自動生成サムネを省き、4分割プレビューを隣に表示。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/639db392111bd7e502ec86fa359c03aa705081a1/chmate-restore-tabs/1.4.50/4.mpp",
+  "created_at": "2026-12-03T10:14:04",
+  "description": "公開pixiv作品をページ順に展開する任意パッチ「pixiv作品の全ページ表示」を追加。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/4a6eaaafec2f6ec1348347d60ac0a764ddb7defa/chmate-restore-tabs/1.4.51/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/639db392111bd7e502ec86fa359c03aa705081a1/chmate-restore-tabs/1.4.50",
-  "version": "1.4.50"
+  "page_url": "https://github.com/takanawamenntai/a/tree/4a6eaaafec2f6ec1348347d60ac0a764ddb7defa/chmate-restore-tabs/1.4.51",
+  "version": "1.4.51"
 }
