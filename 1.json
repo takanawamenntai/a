@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T21:37:30",
-  "description": "未視聴区間に「ざっくり」「詳細」タブを追加。ざっくりでは10秒未満を省略。",
+  "created_at": "2026-12-04T05:35:20",
+  "description": "視聴区間バーをシークバー下端に移動。横画面・全画面・Shorts・PiPでは一覧系ボタンを非表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.31"
+  "version": "1.0.0-dev.79-watch.32"
 }
