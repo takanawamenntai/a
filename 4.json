@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T11:38:07",
-  "description": "YouTubeを除く直接動画ファイルの4分割サムネイルを、配信元を問わず本文とギャラリーに表示します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/58581f5a4fc1c977ff01d479f4c80619bff43c73/chmate-restore-tabs/1.4.84/4.mpp",
+  "created_at": "2026-12-04T11:54:32",
+  "description": "動画ポップアップの操作拡張を選ぶと、フロート再生本体も適用されるようにしました。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/27b5f076395c4390b8042cd3192a6f2e953aeaf9/chmate-restore-tabs/1.4.85/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/58581f5a4fc1c977ff01d479f4c80619bff43c73/chmate-restore-tabs/1.4.84",
-  "version": "1.4.84"
+  "page_url": "https://github.com/takanawamenntai/a/tree/27b5f076395c4390b8042cd3192a6f2e953aeaf9/chmate-restore-tabs/1.4.85",
+  "version": "1.4.85"
 }
