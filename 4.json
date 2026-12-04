@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T14:03:32",
-  "description": "登録済みNGID・ワッチョイを選び、期間指定で保存済みDATから投稿履歴を検索。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/f7b96b5183b6eae97d4411edd869f96e60c3c54d/chmate-restore-tabs/1.4.61/4.mpp",
+  "created_at": "2026-12-04T01:40:31",
+  "description": "診断を「ログ関係」に集約。板の自動取得で保存した画像サムネイルを再利用。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/15ef63e0914d11eee968f7187b180ec3431a6f76/chmate-restore-tabs/1.4.62/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/f7b96b5183b6eae97d4411edd869f96e60c3c54d/chmate-restore-tabs/1.4.61",
-  "version": "1.4.61"
+  "page_url": "https://github.com/takanawamenntai/a/tree/15ef63e0914d11eee968f7187b180ec3431a6f76/chmate-restore-tabs/1.4.62",
+  "version": "1.4.62"
 }
