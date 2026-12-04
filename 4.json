@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T11:26:14",
-  "description": "Xの投稿リンクとMP4直リンクから解決した同じ動画の重複を抑え、4分割サムネイルを本文に反映します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2de8019b28944f1c1bb6aecb48cb355739f13dc5/chmate-restore-tabs/1.4.83/4.mpp",
+  "created_at": "2026-12-04T11:38:07",
+  "description": "YouTubeを除く直接動画ファイルの4分割サムネイルを、配信元を問わず本文とギャラリーに表示します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/58581f5a4fc1c977ff01d479f4c80619bff43c73/chmate-restore-tabs/1.4.84/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/2de8019b28944f1c1bb6aecb48cb355739f13dc5/chmate-restore-tabs/1.4.83",
-  "version": "1.4.83"
+  "page_url": "https://github.com/takanawamenntai/a/tree/58581f5a4fc1c977ff01d479f4c80619bff43c73/chmate-restore-tabs/1.4.84",
+  "version": "1.4.84"
 }
