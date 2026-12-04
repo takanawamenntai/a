@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T03:37:50",
-  "description": "スクロール時の添付判定の再計算と、動画取得中の不要な再描画を削減。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2fe6e80b8bb9750eee857d50a6e72a745d9f60a0/chmate-restore-tabs/1.4.65/4.mpp",
+  "created_at": "2026-12-04T03:48:22",
+  "description": "レスの読み込み段階で添付判定を準備し、本文の描画中は結果を再利用。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/6c6424c26eecfd0e352835d1741eef57327743cd/chmate-restore-tabs/1.4.66/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/2fe6e80b8bb9750eee857d50a6e72a745d9f60a0/chmate-restore-tabs/1.4.65",
-  "version": "1.4.65"
+  "page_url": "https://github.com/takanawamenntai/a/tree/6c6424c26eecfd0e352835d1741eef57327743cd/chmate-restore-tabs/1.4.66",
+  "version": "1.4.66"
 }
