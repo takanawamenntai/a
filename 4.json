@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T08:54:34",
-  "description": "パッチ項目を日本語化し、画像・動画サムネイル、スクロール対策、診断などを個別に選択できるようにしました。スクロール中の画像・動画の一覧更新をまとめます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/f6afecf5802426d17d5685ef762513eac7bbd65f/chmate-restore-tabs/1.4.82/4.mpp",
+  "created_at": "2026-12-04T11:26:14",
+  "description": "Xの投稿リンクとMP4直リンクから解決した同じ動画の重複を抑え、4分割サムネイルを本文に反映します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2de8019b28944f1c1bb6aecb48cb355739f13dc5/chmate-restore-tabs/1.4.83/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/f6afecf5802426d17d5685ef762513eac7bbd65f/chmate-restore-tabs/1.4.82",
-  "version": "1.4.82"
+  "page_url": "https://github.com/takanawamenntai/a/tree/2de8019b28944f1c1bb6aecb48cb355739f13dc5/chmate-restore-tabs/1.4.83",
+  "version": "1.4.83"
 }
