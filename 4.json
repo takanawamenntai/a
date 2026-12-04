@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T08:40:51",
-  "description": "スクロール中の添付一覧の再描画をまとめ、処理待ちでも本文のサムネ候補を保持。X画像の取得URLを修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2207d4d415f802027ff475b73819377771344dc8/chmate-restore-tabs/1.4.81/4.mpp",
+  "created_at": "2026-12-04T08:54:34",
+  "description": "パッチ項目を日本語化し、画像・動画サムネイル、スクロール対策、診断などを個別に選択できるようにしました。スクロール中の画像・動画の一覧更新をまとめます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/f6afecf5802426d17d5685ef762513eac7bbd65f/chmate-restore-tabs/1.4.82/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/2207d4d415f802027ff475b73819377771344dc8/chmate-restore-tabs/1.4.81",
-  "version": "1.4.81"
+  "page_url": "https://github.com/takanawamenntai/a/tree/f6afecf5802426d17d5685ef762513eac7bbd65f/chmate-restore-tabs/1.4.82",
+  "version": "1.4.82"
 }
