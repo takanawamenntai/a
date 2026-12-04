@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T12:37:06",
-  "description": "動画キャッシュの完了通知を処理中も保持し、時刻指定で読めないコマをフレーム番号で再取得します。4分割生成に失敗した工程を診断ログに保存します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/505e89f24a93d2ab947f6f12618a33da146a922e/chmate-restore-tabs/1.4.88/4.mpp",
+  "created_at": "2026-12-04T13:39:14",
+  "description": "取得済みのX画像・動画サムネを、準備完了時に本文とギャラリーへ反映。メディアの取得容量・総容量・進捗率を表示するパッチを追加。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/4841325bebde8957fd23b8cd2c7feeb475d197c9/chmate-restore-tabs/1.4.89/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/505e89f24a93d2ab947f6f12618a33da146a922e/chmate-restore-tabs/1.4.88",
-  "version": "1.4.88"
+  "page_url": "https://github.com/takanawamenntai/a/tree/4841325bebde8957fd23b8cd2c7feeb475d197c9/chmate-restore-tabs/1.4.89",
+  "version": "1.4.89"
 }
