@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T05:50:32",
-  "description": "本文のサムネファイル確認をバックグラウンド化し、添付キャッシュの参照を軽量化。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/89be8222904138cf4c88dd8a39f276cd3bb1d36f/chmate-restore-tabs/1.4.69/4.mpp",
+  "created_at": "2026-12-04T05:57:43",
+  "description": "本文の動画仮サムネイルをバックグラウンドで準備して描画時のファイル確認を削減。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/1d7f2b577f6a8ba345ea5c2876e042413eb1f887/chmate-restore-tabs/1.4.70/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/89be8222904138cf4c88dd8a39f276cd3bb1d36f/chmate-restore-tabs/1.4.69",
-  "version": "1.4.69"
+  "page_url": "https://github.com/takanawamenntai/a/tree/1d7f2b577f6a8ba345ea5c2876e042413eb1f887/chmate-restore-tabs/1.4.70",
+  "version": "1.4.70"
 }
