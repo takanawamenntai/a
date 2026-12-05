@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-05T09:32:17",
-  "description": "YouTubeの進捗表示を抑え、公開サムネイルだけを表示する独立パッチを追加します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/86281a861da1c77d87d1820fbb677eee04093468/chmate-restore-tabs/1.4.96/4.mpp",
+  "created_at": "2026-12-05T13:07:48",
+  "description": "同じ画像の元版と縮小版を別々の添付として表示せず、X動画に対応する静止画の重複を削減します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/5d9c83b8e93d66a5a5128f665f3fd8faa4428228/chmate-restore-tabs/1.4.97/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/86281a861da1c77d87d1820fbb677eee04093468/chmate-restore-tabs/1.4.96",
-  "version": "1.4.96"
+  "page_url": "https://github.com/takanawamenntai/a/tree/5d9c83b8e93d66a5a5128f665f3fd8faa4428228/chmate-restore-tabs/1.4.97",
+  "version": "1.4.97"
 }
