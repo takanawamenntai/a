@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-05T03:08:01",
-  "description": "メディア一覧を閉じると元のスレを選択し、本文画像をダブルタップするたびに設定した幅で拡大します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/db8dbc6945f5b7629cdbab636f1769a9a49fc8a1/chmate-restore-tabs/1.4.94/4.mpp",
+  "created_at": "2026-12-05T03:27:18",
+  "description": "画像ビューアの余白を減らし、本文とギャラリーで拡大処理を共有します。動画は開いた時点で再生を開始します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/8d351fc310a92f9400a2585d62893fbdf525026f/chmate-restore-tabs/1.4.95/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/db8dbc6945f5b7629cdbab636f1769a9a49fc8a1/chmate-restore-tabs/1.4.94",
-  "version": "1.4.94"
+  "page_url": "https://github.com/takanawamenntai/a/tree/8d351fc310a92f9400a2585d62893fbdf525026f/chmate-restore-tabs/1.4.95",
+  "version": "1.4.95"
 }
