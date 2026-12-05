@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T14:33:23",
-  "description": "ダウンロードの進捗を空のサムネ枠と読み込み用の仮枠だけに表示します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/61f1f1033423a81e44c76839768f5456a884f5f1/chmate-restore-tabs/1.4.93/4.mpp",
+  "created_at": "2026-12-05T03:08:01",
+  "description": "メディア一覧を閉じると元のスレを選択し、本文画像をダブルタップするたびに設定した幅で拡大します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/db8dbc6945f5b7629cdbab636f1769a9a49fc8a1/chmate-restore-tabs/1.4.94/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/61f1f1033423a81e44c76839768f5456a884f5f1/chmate-restore-tabs/1.4.93",
-  "version": "1.4.93"
+  "page_url": "https://github.com/takanawamenntai/a/tree/db8dbc6945f5b7629cdbab636f1769a9a49fc8a1/chmate-restore-tabs/1.4.94",
+  "version": "1.4.94"
 }
