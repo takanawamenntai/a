@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-06T10:54:31",
-  "description": "レス選択でチェックしたレスの表示ログをまとめて保存します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/dc27e836f7be4faf13c0c5419432c6e27f875444/chmate-restore-tabs/1.4.105/4.mpp",
+  "created_at": "2026-12-06T11:26:56",
+  "description": "動画の通常サムネの重複を抑え、4分割サムネを生成後に再表示します。レスログに添付種別と4分割の処理状況を記録します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/04bf9e071d354ca975f3b9aacbf2b25c4897e4b0/chmate-restore-tabs/1.4.106/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/dc27e836f7be4faf13c0c5419432c6e27f875444/chmate-restore-tabs/1.4.105",
-  "version": "1.4.105"
+  "page_url": "https://github.com/takanawamenntai/a/tree/04bf9e071d354ca975f3b9aacbf2b25c4897e4b0/chmate-restore-tabs/1.4.106",
+  "version": "1.4.106"
 }
