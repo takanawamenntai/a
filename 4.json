@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-06T02:44:17",
-  "description": "レス表示ログの保存先を Download/ChMate-Logs/レスログ に移しました。名前の昇順で最新が先頭に並びます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/f2f118f6a375ff436003f4bee5e230c6869db371/chmate-restore-tabs/1.4.101/4.mpp",
+  "created_at": "2026-12-06T06:00:20",
+  "description": "レスの表示情報を一部取得できない場合も保存を続け、保存エラーの種類を表示します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/ee02c1836a09db21ad21a1a8d51903dd52bd928d/chmate-restore-tabs/1.4.102/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/f2f118f6a375ff436003f4bee5e230c6869db371/chmate-restore-tabs/1.4.101",
-  "version": "1.4.101"
+  "page_url": "https://github.com/takanawamenntai/a/tree/ee02c1836a09db21ad21a1a8d51903dd52bd928d/chmate-restore-tabs/1.4.102",
+  "version": "1.4.102"
 }
