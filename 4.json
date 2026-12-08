@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T19:18:04",
-  "description": "4分割画像を先に準備し、未完了の場合はタップ後に準備中と表示します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/4dd2081dab087803d8c84b6faa2764fcad49ac25/chmate-restore-tabs/1.4.118/4.mpp",
+  "created_at": "2026-12-08T20:14:00",
+  "description": "動画・GIFの軽量4分割サムネと一緒に、高解像度の4分割画像もキャッシュします。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/38cdcd28ce6be4ac9b0bea4d13bbfd1dacbb4187/chmate-restore-tabs/1.4.119/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/4dd2081dab087803d8c84b6faa2764fcad49ac25/chmate-restore-tabs/1.4.118",
-  "version": "1.4.118"
+  "page_url": "https://github.com/takanawamenntai/a/tree/38cdcd28ce6be4ac9b0bea4d13bbfd1dacbb4187/chmate-restore-tabs/1.4.119",
+  "version": "1.4.119"
 }
