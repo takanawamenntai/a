@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T23:15:31",
-  "description": "メディア設定でキャッシュの期限切れを試算し、削除候補と保護対象を確認できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/cb5ad16426aeed06e28501396252cd0c28ccfb63/chmate-restore-tabs/1.4.124/4.mpp",
+  "created_at": "2026-12-08T23:23:40",
+  "description": "永続読み込み、アーカイブ、保存レスの保護メディア一覧を個別のフォルダに出力できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/146d12994692195ff02ac4a67c084f568df74b35/chmate-restore-tabs/1.4.125/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/cb5ad16426aeed06e28501396252cd0c28ccfb63/chmate-restore-tabs/1.4.124",
-  "version": "1.4.124"
+  "page_url": "https://github.com/takanawamenntai/a/tree/146d12994692195ff02ac4a67c084f568df74b35/chmate-restore-tabs/1.4.125",
+  "version": "1.4.125"
 }
