@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T18:41:29",
-  "description": "小窓のダブルタップで段階拡大し、拡大中のシングルタップで表示開始時の倍率に戻します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/8da6b929966e215af11d2239102c4151252b9adb/chmate-restore-tabs/1.4.117/4.mpp",
+  "created_at": "2026-12-08T19:18:04",
+  "description": "4分割画像を先に準備し、未完了の場合はタップ後に準備中と表示します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/4dd2081dab087803d8c84b6faa2764fcad49ac25/chmate-restore-tabs/1.4.118/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/8da6b929966e215af11d2239102c4151252b9adb/chmate-restore-tabs/1.4.117",
-  "version": "1.4.117"
+  "page_url": "https://github.com/takanawamenntai/a/tree/4dd2081dab087803d8c84b6faa2764fcad49ac25/chmate-restore-tabs/1.4.118",
+  "version": "1.4.118"
 }
