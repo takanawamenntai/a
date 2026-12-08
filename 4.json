@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T22:35:19",
-  "description": "取得元のスレをメディアURLに記録し、保護対象のImgurアルバムは展開後の画像・動画まで保護します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/c224e6a8ec6de0c9ec5a108cae14d30196055918/chmate-restore-tabs/1.4.123/4.mpp",
+  "created_at": "2026-12-08T23:15:31",
+  "description": "メディア設定でキャッシュの期限切れを試算し、削除候補と保護対象を確認できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/cb5ad16426aeed06e28501396252cd0c28ccfb63/chmate-restore-tabs/1.4.124/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/c224e6a8ec6de0c9ec5a108cae14d30196055918/chmate-restore-tabs/1.4.123",
-  "version": "1.4.123"
+  "page_url": "https://github.com/takanawamenntai/a/tree/cb5ad16426aeed06e28501396252cd0c28ccfb63/chmate-restore-tabs/1.4.124",
+  "version": "1.4.124"
 }
