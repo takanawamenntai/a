@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T23:23:40",
-  "description": "永続読み込み、アーカイブ、保存レスの保護メディア一覧を個別のフォルダに出力できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/146d12994692195ff02ac4a67c084f568df74b35/chmate-restore-tabs/1.4.125/4.mpp",
+  "created_at": "2026-12-08T23:40:52",
+  "description": "保存レスの書き込みフックによる起動時の VerifyError を修正します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/03120bab77f4fdbac91b7b726dc901e392d4eb3a/chmate-restore-tabs/1.4.126/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/146d12994692195ff02ac4a67c084f568df74b35/chmate-restore-tabs/1.4.125",
-  "version": "1.4.125"
+  "page_url": "https://github.com/takanawamenntai/a/tree/03120bab77f4fdbac91b7b726dc901e392d4eb3a/chmate-restore-tabs/1.4.126",
+  "version": "1.4.126"
 }
