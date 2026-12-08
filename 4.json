@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T17:53:52",
-  "description": "既存の小窓で、拡大中に再度ダブルタップすると倍率を段階的に上げます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/09a68a73a3489cca44b0472e3ced3eb6e12fac41/chmate-restore-tabs/1.4.115/4.mpp",
+  "created_at": "2026-12-08T18:02:56",
+  "description": "小窓の拡大中にフィット倍率を適用していた分岐を修正します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2a09329b66caba0cb938d8e3f7e9ee83d3949ea3/chmate-restore-tabs/1.4.116/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/09a68a73a3489cca44b0472e3ced3eb6e12fac41/chmate-restore-tabs/1.4.115",
-  "version": "1.4.115"
+  "page_url": "https://github.com/takanawamenntai/a/tree/2a09329b66caba0cb938d8e3f7e9ee83d3949ea3/chmate-restore-tabs/1.4.116",
+  "version": "1.4.116"
 }
