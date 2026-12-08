@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T17:10:22",
-  "description": "本文の画像選択を小窓表示への分岐より前に処理し、アルバムと同じビューアで開きます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/3358112ca9d9a87d15361d5f51bc5b575c50e970/chmate-restore-tabs/1.4.112/4.mpp",
+  "created_at": "2026-12-08T17:24:24",
+  "description": "本文の既存ビューアと移動操作を使い、開く4分割画像を高解像度版に差し替えます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/5c59e317c400923e84a77ab0e70bdc75dfb23d03/chmate-restore-tabs/1.4.113/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/3358112ca9d9a87d15361d5f51bc5b575c50e970/chmate-restore-tabs/1.4.112",
-  "version": "1.4.112"
+  "page_url": "https://github.com/takanawamenntai/a/tree/5c59e317c400923e84a77ab0e70bdc75dfb23d03/chmate-restore-tabs/1.4.113",
+  "version": "1.4.113"
 }
