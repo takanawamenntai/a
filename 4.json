@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T23:40:52",
-  "description": "保存レスの書き込みフックによる起動時の VerifyError を修正します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/03120bab77f4fdbac91b7b726dc901e392d4eb3a/chmate-restore-tabs/1.4.126/4.mpp",
+  "created_at": "2026-12-08T23:47:54",
+  "description": "動画キャッシュの状態をレスログに出し、再生側の保存済み動画から4分割生成を再開します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/a66fcee605a611fa9d66064d702e6ed2e90ee96e/chmate-restore-tabs/1.4.127/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/03120bab77f4fdbac91b7b726dc901e392d4eb3a/chmate-restore-tabs/1.4.126",
-  "version": "1.4.126"
+  "page_url": "https://github.com/takanawamenntai/a/tree/a66fcee605a611fa9d66064d702e6ed2e90ee96e/chmate-restore-tabs/1.4.127",
+  "version": "1.4.127"
 }
