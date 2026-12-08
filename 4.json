@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T18:02:56",
-  "description": "小窓の拡大中にフィット倍率を適用していた分岐を修正します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/2a09329b66caba0cb938d8e3f7e9ee83d3949ea3/chmate-restore-tabs/1.4.116/4.mpp",
+  "created_at": "2026-12-08T18:41:29",
+  "description": "小窓のダブルタップで段階拡大し、拡大中のシングルタップで表示開始時の倍率に戻します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/8da6b929966e215af11d2239102c4151252b9adb/chmate-restore-tabs/1.4.117/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/2a09329b66caba0cb938d8e3f7e9ee83d3949ea3/chmate-restore-tabs/1.4.116",
-  "version": "1.4.116"
+  "page_url": "https://github.com/takanawamenntai/a/tree/8da6b929966e215af11d2239102c4151252b9adb/chmate-restore-tabs/1.4.117",
+  "version": "1.4.117"
 }
