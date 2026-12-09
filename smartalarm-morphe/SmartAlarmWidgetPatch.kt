@@ -12,9 +12,9 @@ private const val BASE = "nextalarmskipdisablewidget"
 private fun Element.android(name: String, value: String) = setAttribute("android:$name", value)
 private fun Element.id() = getAttribute("android:id").substringAfterLast('/')
 
-val smartAlarmWidget4x2 = patch(
-    name = "Smart Alarm - 4x2 Skip / OFF widget",
-    description = "Expands the next alarm Skip / OFF widget to 4x2 with larger controls and text. Only this widget is changed.",
+val smartAlarmWidget2x2 = patch(
+    name = "Smart Alarm - 2x2 Skip / OFF widget",
+    description = "Expands the next alarm Skip / OFF widget to 2x2 with alarm information above two side-by-side controls. Only this widget is changed.",
     default = false,
 ) {
     compatibleWith(
@@ -27,12 +27,12 @@ val smartAlarmWidget4x2 = patch(
         } ?: throw PatchException("Smart Alarm widget onReceive method not found")
         val impl = method.implementation ?: throw PatchException("No widget method body")
         val edits = mapOf(
-            0x87 to Triple(5, 0x4120, 0x4188),
-            0x89 to Triple(6, 0x4180, 0x41d0),
-            0x8b to Triple(15, 0x4140, 0x41b0),
-            0x99 to Triple(4, 0x4100, 0x4160),
-            0xae to Triple(3, 0x4170, 0x41c0),
-            0xb5 to Triple(4, 0x41a0, 0x4210),
+            0x87 to Triple(5, 0x4120, 0x4140),
+            0x89 to Triple(6, 0x4180, 0x4180),
+            0x8b to Triple(15, 0x4140, 0x4140),
+            0x99 to Triple(4, 0x4100, 0x4120),
+            0xae to Triple(3, 0x4170, 0x4180),
+            0xb5 to Triple(4, 0x41a0, 0x41e0),
         )
         var offset = 0
         val indices = mutableMapOf<Int, Pair<Int, Int>>()
@@ -49,7 +49,7 @@ val smartAlarmWidget4x2 = patch(
         val providers = paths.filter { it.endsWith("/$BASE.xml") }
         val layouts = paths.filter { it.substringAfterLast('/').startsWith("${BASE}_layout_inner") }
         if (providers.size != 2 || layouts.size != 8) throw PatchException("Unexpected widget resources: ${providers.size} providers, ${layouts.size} layouts")
-        val textSizes = mapOf("alarmText" to "24sp", "timeDisplay" to "36sp", "am_pm" to "17sp", "day" to "17sp")
+        val textSizes = mapOf("alarmText" to "16sp", "timeDisplay" to "28sp", "am_pm" to "12sp", "day" to "12sp")
         val requiredIds = textSizes.keys + setOf("skip_disable_button_layout", "skip", "disable")
         layouts.forEach { path ->
             document(path).use { doc ->
@@ -62,26 +62,60 @@ val smartAlarmWidget4x2 = patch(
             document(path).use { doc ->
                 val root = doc.documentElement
                 if (root.tagName != "appwidget-provider") throw PatchException("Not a widget provider: $path")
-                root.android("minWidth", "250dp")
+                root.android("minWidth", "110dp")
                 root.android("minHeight", "110dp")
-                root.android("minResizeWidth", "250dp")
+                root.android("minResizeWidth", "110dp")
                 root.android("minResizeHeight", "110dp")
                 root.android("resizeMode", "horizontal|vertical")
-                root.android("targetCellWidth", "4")
+                root.android("targetCellWidth", "2")
                 root.android("targetCellHeight", "2")
-                root.android("maxResizeWidth", "450dp")
+                root.android("maxResizeWidth", "320dp")
             }
         }
         layouts.forEach { path ->
             document(path).use { doc ->
+                val root = doc.documentElement
                 val nodes = doc.getElementsByTagName("*")
+                val buttonRow = (0 until nodes.length).mapNotNull { nodes.item(it) as? Element }
+                    .single { it.id() == "skip_disable_button_layout" }
+                val info = (0 until nodes.length).mapNotNull { nodes.item(it) as? Element }
+                    .single { it.id() == "alarmText" }.parentNode as Element
+                if (buttonRow.parentNode != root || info.parentNode != root)
+                    throw PatchException("Unexpected widget layout hierarchy: $path")
+                root.android("orientation", "vertical")
+                root.android("layout_marginLeft", "3dp")
+                root.android("layout_marginRight", "3dp")
+                root.android("gravity", "center")
+                info.android("layout_width", "match_parent")
+                info.android("layout_height", "wrap_content")
+                info.android("layout_marginLeft", "0dp")
+                info.android("gravity", "center")
+                root.appendChild(buttonRow)
+                buttonRow.android("orientation", "horizontal")
+                buttonRow.android("layout_height", "0dp")
+                buttonRow.android("layout_weight", "1")
+                buttonRow.android("paddingTop", "3dp")
+                buttonRow.android("paddingBottom", "3dp")
+                buttonRow.android("gravity", "center")
+                val children = buttonRow.childNodes
+                for (j in 0 until children.length) {
+                    val child = children.item(j) as? Element ?: continue
+                    if (child.tagName != "Button") {
+                        child.android("layout_width", "3dp")
+                        child.android("layout_height", "1dp")
+                        child.android("paddingBottom", "0dp")
+                    }
+                }
                 for (i in 0 until nodes.length) {
                     val node = nodes.item(i) as? Element ?: continue
                     when (val id = node.id()) {
-                        "skip_disable_button_layout" -> node.android("layout_width", "100dp")
+                        "skip_disable_button_layout" -> node.android("layout_width", "match_parent")
                         "skip", "disable" -> {
-                            node.android("layout_width", "90dp")
-                            node.android("textSize", "26sp")
+                            node.android("layout_width", "0dp")
+                            node.android("layout_height", "match_parent")
+                            node.android("layout_marginRight", "0dp")
+                            node.android("layout_weight", "1")
+                            node.android("textSize", "16sp")
                         }
                         in textSizes -> node.android("textSize", textSizes.getValue(id))
                     }
@@ -95,7 +129,7 @@ val smartAlarmWidget4x2 = patch(
                 for (i in 0 until nodes.length) {
                     val node = nodes.item(i) as? Element ?: continue
                     if (node.getAttribute("name") == "next_alarm_skip_disable_widget")
-                        node.textContent = node.textContent.replace("(2x1)", "(4x2)").replace("(2×1)", "(4×2)")
+                        node.textContent = node.textContent.replace("(2x1)", "(2x2)").replace("(2×1)", "(2×2)")
                 }
             }
         }
