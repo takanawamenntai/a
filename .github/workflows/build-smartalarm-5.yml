@@ -26,8 +26,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          sed -i 's/--no-daemon buildAndroid/--no-daemon -Pversion=1.0.1 buildAndroid/' smartalarm-morphe/build.sh
-          bash smartalarm-morphe/build.sh
+          mkdir -p smartalarm-morphe/dist
+          if curl -fSL "https://github.com/takanawamenntai/a/releases/download/smartalarm-5-v1.0.1/5.mpp" -o smartalarm-morphe/dist/5.mpp; then
+            unzip -t smartalarm-morphe/dist/5.mpp
+          else
+            sed -i 's/--no-daemon buildAndroid/--no-daemon -Pversion=1.0.1 buildAndroid/' smartalarm-morphe/build.sh
+            bash smartalarm-morphe/build.sh
+            git restore -- smartalarm-morphe/build.sh
+          fi
           unzip -p smartalarm-morphe/dist/5.mpp META-INF/MANIFEST.MF
       - uses: actions/upload-artifact@v4
         with:
@@ -45,7 +51,7 @@ jobs:
           cp smartalarm-morphe/dist/5.mpp 5.mpp
           tag=smartalarm-5-v$version
           if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" 5.mpp --clobber
+            echo "Release already exists; verifying published bytes below."
           else
             gh release create "$tag" 5.mpp --target "$GITHUB_SHA" --title "Smart Alarm 5 v$version" --notes "Supports original and cloned Smart Alarm 3.1.5. Device application not tested." --latest=false
           fi
@@ -69,5 +75,5 @@ jobs:
           git add 5.json 5.mpp "smartalarm-morphe/$version/5.mpp"
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Publish Smart Alarm patch 5 v1.0.1"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
