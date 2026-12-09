@@ -1,0 +1,60 @@
+name: Build and publish Smart Alarm (5)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'smartalarm-morphe/SmartAlarmWidgetPatch.kt'
+      - 'smartalarm-morphe/build.sh'
+      - '.github/workflows/build-smartalarm-5.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  packages: read
+concurrency:
+  group: smartalarm-publish-5
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build 5.mpp
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash smartalarm-morphe/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smartalarm-5
+          path: smartalarm-morphe/dist/5.mpp
+          if-no-files-found: error
+      - name: Publish only number 5
+        run: |
+          set -euo pipefail
+          version=1.0.0
+          mkdir -p "smartalarm-morphe/$version"
+          cp smartalarm-morphe/dist/5.mpp "smartalarm-morphe/$version/5.mpp"
+          cp smartalarm-morphe/dist/5.mpp 5.mpp
+          python3 - <<'PY'
+          import json, datetime
+          from pathlib import Path
+          data = {
+              "created_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+              "description": "スマートアラーム クローン版 v3.1.5 用。次回アラーム SKIP / OFF ウィジェットを4×2に拡大。Android実機未検証。",
+              "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/smartalarm-morphe/1.0.0/5.mpp",
+              "signature_download_url": "",
+              "page_url": "https://github.com/takanawamenntai/a/tree/main/smartalarm-morphe/1.0.0",
+              "version": "1.0.0"
+          }
+          Path("5.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 5.json 5.mpp "smartalarm-morphe/$version/5.mpp"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish Smart Alarm patch 5 v1.0.0"
+          git pull --rebase origin main
+          git push origin HEAD:main
