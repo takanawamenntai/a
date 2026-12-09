@@ -1,0 +1,60 @@
+name: Verify and repair Smart Alarm delivery (5)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-smartalarm-5.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: smartalarm-delivery-5
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect the existing bundle
+        run: |
+          set -euo pipefail
+          unzip -t 5.mpp
+          unzip -p 5.mpp META-INF/MANIFEST.MF
+          sha256sum 5.mpp
+          for url in \
+            https://raw.githubusercontent.com/takanawamenntai/a/main/5.json \
+            https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/5.json \
+            https://raw.githubusercontent.com/takanawamenntai/a/03e5f6b03a44ba2c7d6b1bd5ea995c5157d4c521/smartalarm-morphe/1.0.0/5.mpp; do
+            echo "$url"
+            curl -sSL -o /tmp/smartalarm-response -w 'HTTP %{http_code} bytes %{size_download}\n' "$url" || true
+          done
+      - name: Publish independent release asset and verify anonymously
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          tag=smartalarm-5-v1.0.0
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" 5.mpp --clobber
+          else
+            gh release create "$tag" 5.mpp --target "$GITHUB_SHA" --title "Smart Alarm 5 v1.0.0" --notes "Smart Alarm clone 3.1.5; 4x2 widget. Device application not tested." --latest=false
+          fi
+          export DOWNLOAD_URL="https://github.com/takanawamenntai/a/releases/download/$tag/5.mpp"
+          curl -fSL --retry 6 --retry-all-errors --retry-delay 3 "$DOWNLOAD_URL" -o /tmp/downloaded-5.mpp
+          cmp 5.mpp /tmp/downloaded-5.mpp
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path("5.json")
+          d=json.loads(p.read_text())
+          d["download_url"]=os.environ["DOWNLOAD_URL"]
+          d["page_url"]="https://github.com/takanawamenntai/a/releases/tag/smartalarm-5-v1.0.0"
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 5.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Serve Smart Alarm 5 through verified release download"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
