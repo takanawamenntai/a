@@ -1,8 +1,8 @@
 {
   "created_at": "2026-12-09T10:29:40",
   "description": "スマートアラーム クローン版 v3.1.5 用。次回アラーム SKIP / OFF ウィジェットを4×2に拡大。Android実機未検証。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/03e5f6b03a44ba2c7d6b1bd5ea995c5157d4c521/smartalarm-morphe/1.0.0/5.mpp",
+  "download_url": "https://github.com/takanawamenntai/a/releases/download/smartalarm-5-v1.0.0/5.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/03e5f6b03a44ba2c7d6b1bd5ea995c5157d4c521/smartalarm-morphe/1.0.0",
+  "page_url": "https://github.com/takanawamenntai/a/releases/tag/smartalarm-5-v1.0.0",
   "version": "1.0.0"
 }
