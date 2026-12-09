@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-09T00:27:36",
-  "description": "概要・コメント・チャット・AI表示中に一覧ボタンを非表示。再生リストの連続再生切り替えを復元。",
+  "created_at": "2026-12-09T00:48:01",
+  "description": "視聴区間バーの位置設定、履歴詳細の戻るボタンと動画情報、配信一覧の詳細・グリッド・簡易表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.33.1"
+  "version": "1.0.0-dev.79-watch.34"
 }
