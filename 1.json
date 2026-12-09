@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-09T08:57:07",
-  "description": "動画の再生画面で連続再生ボタンを非表示。再生リスト一覧で再表示。",
+  "created_at": "2026-12-09T09:32:24",
+  "description": "ジャンルの時間非表示と残り時間・変更・解除。簡易表示の時間を1行にまとめ、配信ごとに区切り線を追加。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.35"
+  "version": "1.0.0-dev.79-watch.36.1"
 }
