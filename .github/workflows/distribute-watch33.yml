@@ -1,0 +1,58 @@
+name: Distribute StreamClock watch.33.1
+on:
+  push:
+    branches: [distribution/watch33-panels]
+    paths: ['.github/workflows/distribute-watch33.yml']
+permissions:
+  contents: write
+jobs:
+  distribute:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify release bytes and publish the public feed
+        run: |
+          set -euo pipefail
+          sha256sum --check <<'SUMS'
+          10d9ad27514ded5b81784a7ef51d2ead004efa670ad4993415c1420aa5a02c91  1.mpp
+          7b98ac71de68ea6db7117df1ff2357ec8487d7395c0a3886087a5b09b73f3f4e  2.mpp
+          SUMS
+          stage="$(mktemp -d)"
+          cp 1.mpp 2.mpp "$stage/"
+          git fetch origin main
+          git switch -c publish-watch33 origin/main
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          assert all(json.loads(Path(name + ".json").read_text())["version"] == "1.0.0-dev.79-watch.32"
+                     for name in ("1", "2", "2-urv"))
+          PY
+          gh release upload x "$stage/1.mpp" "$stage/2.mpp" --clobber --repo "$GITHUB_REPOSITORY"
+          gh release download x --repo "$GITHUB_REPOSITORY" --pattern '1.mpp' --pattern '2.mpp' --dir "$stage/readback"
+          for asset in 1.mpp 2.mpp; do
+            cmp "$stage/$asset" "$stage/readback/$asset"
+            cp "$stage/$asset" "$asset"
+          done
+          python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          for name, asset in (("1", "1"), ("2", "2"), ("2-urv", "2")):
+              path = Path(name + ".json")
+              data = json.loads(path.read_text())
+              data.update(version="1.0.0-dev.79-watch.33.1",
+                          created_at=datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0).isoformat(),
+                          description="概要・コメント・チャット・AI表示中に一覧ボタンを非表示。再生リストの連続再生切り替えを復元。",
+                          download_url=f"https://github.com/takanawamenntai/a/releases/download/x/{asset}.mpp",
+                          signature_download_url="")
+              path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+          PY
+          git add 1.mpp 2.mpp 1.json 2.json 2-urv.json
+          git -c user.name=streamclock-sync -c user.email=sync@users.noreply.github.com commit -m 'Publish StreamClock watch.33.1 player overlay positioning'
+          git push origin HEAD:main
+          git fetch origin main
+          for name in 1.mpp 2.mpp 1.json 2.json 2-urv.json; do
+            git show "origin/main:$name" | cmp "$name" -
+          done
