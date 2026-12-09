@@ -12,7 +12,7 @@ permissions:
   packages: read
 concurrency:
   group: smartalarm-publish-5
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,29 +25,42 @@ jobs:
       - name: Build 5.mpp
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash smartalarm-morphe/build.sh
+        run: |
+          sed -i 's/--no-daemon buildAndroid/--no-daemon -Pversion=1.0.1 buildAndroid/' smartalarm-morphe/build.sh
+          bash smartalarm-morphe/build.sh
+          unzip -p smartalarm-morphe/dist/5.mpp META-INF/MANIFEST.MF
       - uses: actions/upload-artifact@v4
         with:
           name: smartalarm-5
           path: smartalarm-morphe/dist/5.mpp
           if-no-files-found: error
       - name: Publish only number 5
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          version=1.0.0
+          version=1.0.1
           mkdir -p "smartalarm-morphe/$version"
           cp smartalarm-morphe/dist/5.mpp "smartalarm-morphe/$version/5.mpp"
           cp smartalarm-morphe/dist/5.mpp 5.mpp
+          tag=smartalarm-5-v$version
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" 5.mpp --clobber
+          else
+            gh release create "$tag" 5.mpp --target "$GITHUB_SHA" --title "Smart Alarm 5 v$version" --notes "Supports original and cloned Smart Alarm 3.1.5. Device application not tested." --latest=false
+          fi
+          curl -fSL --retry 6 --retry-all-errors --retry-delay 3 "https://github.com/takanawamenntai/a/releases/download/$tag/5.mpp" -o /tmp/smartalarm-5-check.mpp
+          cmp 5.mpp /tmp/smartalarm-5-check.mpp
           python3 - <<'PY'
           import json, datetime
           from pathlib import Path
           data = {
-              "created_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
-              "description": "スマートアラーム クローン版 v3.1.5 用。次回アラーム SKIP / OFF ウィジェットを4×2に拡大。Android実機未検証。",
-              "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/smartalarm-morphe/1.0.0/5.mpp",
+              "created_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"),
+              "description": "スマートアラーム 本家版・クローン版 v3.1.5 用。次回アラーム SKIP / OFF ウィジェットを4×2に拡大。Android実機未検証。",
+              "download_url": "https://github.com/takanawamenntai/a/releases/download/smartalarm-5-v1.0.1/5.mpp",
               "signature_download_url": "",
-              "page_url": "https://github.com/takanawamenntai/a/tree/main/smartalarm-morphe/1.0.0",
-              "version": "1.0.0"
+              "page_url": "https://github.com/takanawamenntai/a/releases/tag/smartalarm-5-v1.0.1",
+              "version": "1.0.1"
           }
           Path("5.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           PY
@@ -55,6 +68,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add 5.json 5.mpp "smartalarm-morphe/$version/5.mpp"
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Publish Smart Alarm patch 5 v1.0.0"
+          git commit -m "Publish Smart Alarm patch 5 v1.0.1"
           git pull --rebase origin main
           git push origin HEAD:main
