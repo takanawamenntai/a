@@ -17,7 +17,10 @@ val smartAlarmWidget4x2 = patch(
     description = "Expands the next alarm Skip / OFF widget to 4x2 with larger controls and text. Only this widget is changed.",
     default = false,
 ) {
-    compatibleWith(Compatibility(name = "Smart Alarm (Morphe clone)", packageName = "jp.tanyu.SmartAlarm.morphe", targets = listOf(AppTarget(version = "3.1.5"))))
+    compatibleWith(
+        Compatibility(name = "Smart Alarm", packageName = "jp.tanyu.SmartAlarm", targets = listOf(AppTarget(version = "3.1.5"))),
+        Compatibility(name = "Smart Alarm (Morphe clone)", packageName = "jp.tanyu.SmartAlarm.morphe", targets = listOf(AppTarget(version = "3.1.5")))
+    )
     execute {
         val method = mutableClassDefBy("Ljp/tanyu/SmartAlarm/NextAlarmSkipDisableWidget;").methods.singleOrNull {
             it.name == "onReceive" && it.parameterTypes.map { p -> p.toString() } == listOf("Landroid/content/Context;", "Landroid/content/Intent;") && it.returnType == "V"
