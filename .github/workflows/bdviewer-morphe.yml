@@ -54,6 +54,26 @@ jobs:
           cp app/src/main/assets/{hybrid.html,quick.js,mira.js,original-layout.css,mira-layout.css} morphe/patches/src/main/resources/bdviewer/
           cat /tmp/bdviewer-runtime.js app/src/main/assets/hybrid.js > morphe/patches/src/main/resources/bdviewer/hybrid.js
           node --check morphe/patches/src/main/resources/bdviewer/hybrid.js
+      - name: Package signature-preserving in-app update ZIP
+        run: |
+          python3 - <<'PY'
+          import pathlib,json,hashlib,zipfile
+          p=json.loads(pathlib.Path('bdviewer-morphe/payload.json').read_text())
+          root=pathlib.Path('bdviewer-morphe/work/morphe/patches/src/main/resources/bdviewer')
+          names=['hybrid.html','hybrid.js','quick.js','mira.js','original-layout.css','mira-layout.css']
+          files={n:(root/n).read_bytes() for n in names}
+          assert all(0<len(b)<=4*1024*1024 for b in files.values())
+          assert sum(map(len,files.values()))<=12*1024*1024
+          manifest={'app':'BDViewerMobile','baseApi':1,'version':p['version'],'files':{n:hashlib.sha256(b).hexdigest() for n,b in files.items()}}
+          out=pathlib.Path('/tmp/BDViewerMobile-patch-v'+p['version']+'.zip')
+          with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('manifest.json',json.dumps(manifest,sort_keys=True))
+              for n,b in files.items(): z.writestr(n,b)
+          with zipfile.ZipFile(out) as z:
+              assert z.testzip() is None
+              assert set(z.namelist())==set(names+['manifest.json'])
+              assert all(hashlib.sha256(z.read(n)).hexdigest()==manifest['files'][n] for n in names)
+          PY
       - name: Build Android Morphe patch
         working-directory: bdviewer-morphe/work/morphe
         run: gradle :patches:buildAndroid --no-daemon
@@ -74,9 +94,9 @@ jobs:
           VERSION=$(python3 -c 'import json;print(json.load(open("bdviewer-morphe/payload.json"))["version"])')
           TAG="bdviewer-6-v$VERSION"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" /tmp/6.mpp --clobber
+            gh release upload "$TAG" /tmp/6.mpp "/tmp/BDViewerMobile-patch-v$VERSION.zip" --clobber
           else
-            gh release create "$TAG" /tmp/6.mpp --target "$GITHUB_SHA" --title "BDViewerMobile Morphe v$VERSION" --notes "Base v1 (1.9.0), jp.local.bd2mobile. Source 6." --latest=false
+            gh release create "$TAG" /tmp/6.mpp "/tmp/BDViewerMobile-patch-v$VERSION.zip" --target "$GITHUB_SHA" --title "BDViewerMobile Morphe v$VERSION" --notes "Base v1 (1.9.0), jp.local.bd2mobile. Source 6. ZIP: in-app update without reinstalling or changing the existing APK signature." --latest=false
           fi
       - name: Update source 6 after successful release
         run: |
