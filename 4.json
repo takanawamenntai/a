@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-10T22:43:45",
-  "description": "独立パッチ「スレの未読範囲」を追加。レス長押しでA点・B点を登録し、範囲を別タブに表示します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/72c0b9a42294611520508b9239b0162ca02e1fa3/chmate-restore-tabs/1.4.133/4.mpp",
+  "created_at": "2026-12-10T22:52:41",
+  "description": "ツリーで先に読んだ返信を個別に記録し、未読範囲タブの「ここまで読んだ」を範囲ごとに保存します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/a3d75ad08552df591c14964f703d01d44c85c03e/chmate-restore-tabs/1.4.134/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/72c0b9a42294611520508b9239b0162ca02e1fa3/chmate-restore-tabs/1.4.133",
-  "version": "1.4.133"
+  "page_url": "https://github.com/takanawamenntai/a/tree/a3d75ad08552df591c14964f703d01d44c85c03e/chmate-restore-tabs/1.4.134",
+  "version": "1.4.134"
 }
