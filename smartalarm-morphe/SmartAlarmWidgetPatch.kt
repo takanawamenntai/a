@@ -209,7 +209,7 @@ val smartAlarmChangeIcon = patch(
             "8. 紫・ガラス時計" to "purple",
         ),
         required = true,
-        validator = { value -> value == "original" || smartAlarmIconData.containsKey(value) }
+        validator = { value -> value != null && (value == "original" || smartAlarmIconData.containsKey(value)) }
     )
     execute {
         val selected = icon ?: throw PatchException("Icon choice is required")
