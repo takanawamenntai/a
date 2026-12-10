@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-10T13:47:49",
-  "description": "板の自動取得でImgurアルバム内のメディアを保存します。Xなどの直接動画と画像は保存を確認し、未完了の項目を再試行します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/e6bcb5becd3fe3f0aca773cb2b44811669c3895e/chmate-restore-tabs/1.4.132/4.mpp",
+  "created_at": "2026-12-10T22:43:45",
+  "description": "独立パッチ「スレの未読範囲」を追加。レス長押しでA点・B点を登録し、範囲を別タブに表示します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/72c0b9a42294611520508b9239b0162ca02e1fa3/chmate-restore-tabs/1.4.133/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/e6bcb5becd3fe3f0aca773cb2b44811669c3895e/chmate-restore-tabs/1.4.132",
-  "version": "1.4.132"
+  "page_url": "https://github.com/takanawamenntai/a/tree/72c0b9a42294611520508b9239b0162ca02e1fa3/chmate-restore-tabs/1.4.133",
+  "version": "1.4.133"
 }
