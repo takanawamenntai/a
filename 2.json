@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-09T15:49:59",
-  "description": "YouTube内ミニプレーヤーへ縮めたときに配信一覧と視聴途中を再表示。",
+  "created_at": "2026-12-10T09:15:39",
+  "description": "視聴途中でチャンネル別ジャンル一覧と視聴済み・未視聴の動画を表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.38"
+  "version": "1.0.0-dev.79-watch.39"
 }
