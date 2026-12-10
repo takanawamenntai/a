@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-10T22:52:41",
-  "description": "ツリーで先に読んだ返信を個別に記録し、未読範囲タブの「ここまで読んだ」を範囲ごとに保存します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/a3d75ad08552df591c14964f703d01d44c85c03e/chmate-restore-tabs/1.4.134/4.mpp",
+  "created_at": "2026-12-10T23:26:02",
+  "description": "手動再読み込み後に既読目印へ復帰し、末端での自動更新後はツリーの個別既読の記録を一時停止します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/0683d91d1fad9df3fc1f3f951320c1a7e634d289/chmate-restore-tabs/1.4.135/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/a3d75ad08552df591c14964f703d01d44c85c03e/chmate-restore-tabs/1.4.134",
-  "version": "1.4.134"
+  "page_url": "https://github.com/takanawamenntai/a/tree/0683d91d1fad9df3fc1f3f951320c1a7e634d289/chmate-restore-tabs/1.4.135",
+  "version": "1.4.135"
 }
