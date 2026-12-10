@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-09T00:59:54",
-  "description": "保存レスなどのX動画を動画IDで照合し、URL違いの4分割画像も保護します。本文のサムネイルも期限切れ照合の対象に追加しました。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/46930c3dbf26e9ca79d4448545be80196ea04748/chmate-restore-tabs/1.4.131/4.mpp",
+  "created_at": "2026-12-10T13:47:49",
+  "description": "板の自動取得でImgurアルバム内のメディアを保存します。Xなどの直接動画と画像は保存を確認し、未完了の項目を再試行します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/e6bcb5becd3fe3f0aca773cb2b44811669c3895e/chmate-restore-tabs/1.4.132/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/46930c3dbf26e9ca79d4448545be80196ea04748/chmate-restore-tabs/1.4.131",
-  "version": "1.4.131"
+  "page_url": "https://github.com/takanawamenntai/a/tree/e6bcb5becd3fe3f0aca773cb2b44811669c3895e/chmate-restore-tabs/1.4.132",
+  "version": "1.4.132"
 }
