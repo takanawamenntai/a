@@ -1,0 +1,98 @@
+name: BDViewerMobile Morphe source 6
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'bdviewer-morphe/payload.json'
+      - '.github/workflows/bdviewer-morphe.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  packages: read
+concurrency:
+  group: bdviewer-morphe-6
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.7.1'
+      - name: Materialize source
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,re
+          p=json.loads(pathlib.Path('bdviewer-morphe/payload.json').read_text())
+          assert re.fullmatch(r'\d+\.\d+\.\d+',p['version'])
+          root=pathlib.Path('bdviewer-morphe/work')
+          for name,content in p['files'].items():
+              path=pathlib.PurePosixPath(name)
+              assert not path.is_absolute() and '..' not in path.parts
+              dest=root.joinpath(*path.parts)
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              dest.write_text(content,encoding='utf-8')
+          PY
+      - name: Build internal viewer assets
+        working-directory: bdviewer-morphe/work
+        run: |
+          node tests/variants.test.cjs
+          npm install --prefix tools --no-audit --no-fund
+          tools/node_modules/.bin/esbuild tools/internal-renderer.js --bundle --format=iife --platform=browser --loader:.css=text --minify --outfile=/tmp/bdviewer-runtime.js
+          mkdir -p morphe/patches/src/main/resources/bdviewer
+          cp app/src/main/assets/{hybrid.html,quick.js,mira.js,original-layout.css,mira-layout.css} morphe/patches/src/main/resources/bdviewer/
+          cat /tmp/bdviewer-runtime.js app/src/main/assets/hybrid.js > morphe/patches/src/main/resources/bdviewer/hybrid.js
+          node --check morphe/patches/src/main/resources/bdviewer/hybrid.js
+      - name: Build Android Morphe patch
+        working-directory: bdviewer-morphe/work/morphe
+        run: gradle :patches:buildAndroid --no-daemon
+      - name: Verify MPP and publish release
+        run: |
+          MPP=$(find bdviewer-morphe/work/morphe/patches/build/libs -name '*.mpp' -type f | head -1)
+          test -n "$MPP"
+          cp "$MPP" /tmp/6.mpp
+          python3 - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('/tmp/6.mpp') as z:
+              assert z.testzip() is None
+              names=set(z.namelist())
+              assert 'classes.dex' in names, names
+              for n in ['hybrid.html','hybrid.js','quick.js','mira.js','original-layout.css','mira-layout.css']:
+                  assert 'bdviewer/'+n in names, n
+          PY
+          VERSION=$(python3 -c 'import json;print(json.load(open("bdviewer-morphe/payload.json"))["version"])')
+          TAG="bdviewer-6-v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" /tmp/6.mpp --clobber
+          else
+            gh release create "$TAG" /tmp/6.mpp --target "$GITHUB_SHA" --title "BDViewerMobile Morphe v$VERSION" --notes "Base v1 (1.9.0), jp.local.bd2mobile. Source 6." --latest=false
+          fi
+      - name: Update source 6 after successful release
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 - <<'PY'
+          import json,datetime,pathlib
+          p=json.loads(pathlib.Path('bdviewer-morphe/payload.json').read_text())
+          v=p['version']; tag='bdviewer-6-v'+v
+          base='https://github.com/takanawamenntai/a/releases'
+          metadata={'created_at':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S'),'description':'BDViewerMobile Base v1 用。内部ビューア、音声同期・キャッシュ、Motion自然順。','download_url':base+'/download/'+tag+'/6.mpp','signature_download_url':'','page_url':base+'/tag/'+tag,'version':v}
+          pathlib.Path('6.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git add 6.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update BDViewerMobile Morphe source 6"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
