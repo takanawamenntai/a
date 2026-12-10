@@ -138,3 +138,94 @@ val smartAlarmWidget2x2 = patch(
         }
     }
 }
+
+
+// Identity patches are intentionally independent of the widget patch.
+private fun launcherEntries(root: Element): List<Element> {
+    val apps = root.getElementsByTagName("application")
+    if (apps.length != 1) throw PatchException("Expected one application element")
+    val app = apps.item(0) as Element
+    val result = mutableListOf(app)
+    for (i in 0 until app.childNodes.length) {
+        val child = app.childNodes.item(i) as? Element ?: continue
+        val main = child.tagName == "activity" &&
+            child.getAttribute("android:name").endsWith(".SmartAlarmActivity")
+        val alias = child.tagName == "activity-alias" &&
+            child.getAttribute("android:targetActivity").endsWith(".SmartAlarmActivity")
+        if (main || alias) result.add(child)
+    }
+    if (result.size < 2) throw PatchException("Smart Alarm launcher entries not found")
+    return result
+}
+
+val smartAlarmChangeName = patch(
+    name = "Smart Alarm - Change app name",
+    description = "ホーム画面とアプリ情報に表示するアプリ名を変更します。パッケージ名とアラームの設定は変更しません。",
+    default = false,
+) {
+    compatibleWith(
+        Compatibility(name = "Smart Alarm", packageName = "jp.tanyu.SmartAlarm", targets = listOf(AppTarget(version = "3.1.5"))),
+        Compatibility(name = "Smart Alarm (Morphe clone)", packageName = "jp.tanyu.SmartAlarm.morphe", targets = listOf(AppTarget(version = "3.1.5")))
+    )
+    val label by stringOption(
+        key = "appName",
+        default = "スマートアラーム改",
+        title = "アプリ名",
+        description = "任意の表示名を入力してください。",
+        required = true,
+        validator = { value -> value != null && value.isNotBlank() && value.length <= 40 && !value.trimStart().startsWith("@") && !value.trimStart().startsWith("?") }
+    )
+    execute {
+        val selected = label?.trim() ?: throw PatchException("App name is required")
+        document("AndroidManifest.xml").use { doc ->
+            launcherEntries(doc.documentElement).forEach { it.android("label", selected) }
+        }
+    }
+}
+
+val smartAlarmChangeIcon = patch(
+    name = "Smart Alarm - Change app icon",
+    description = "元のアイコンと作成済みの8種類から選択します。紫のガラス時計が初期値です。",
+    default = false,
+) {
+    compatibleWith(
+        Compatibility(name = "Smart Alarm", packageName = "jp.tanyu.SmartAlarm", targets = listOf(AppTarget(version = "3.1.5"))),
+        Compatibility(name = "Smart Alarm (Morphe clone)", packageName = "jp.tanyu.SmartAlarm.morphe", targets = listOf(AppTarget(version = "3.1.5")))
+    )
+    val icon by stringOption(
+        key = "appIcon",
+        default = "purple",
+        title = "アイコン (9種類)",
+        description = "紫を初期値とし、元のアイコンも選べます。",
+        values = linkedMapOf(
+            "0. 元のアイコン" to "original",
+            "1. 青・光沢" to "blue_gloss",
+            "2. 紺・ガラス" to "navy_glass",
+            "3. 青・電波マーク" to "blue_signal",
+            "4. 黒・シアン発光" to "cyan_neon",
+            "5. 青・シンプル" to "blue_flat",
+            "6. サイバー時計" to "cyber",
+            "7. オレンジ・笑顔" to "orange",
+            "8. 紫・ガラス時計" to "purple",
+        ),
+        required = true,
+        validator = { value -> value == "original" || smartAlarmIconData.containsKey(value) }
+    )
+    execute {
+        val selected = icon ?: throw PatchException("Icon choice is required")
+        if (selected != "original") {
+            val encoded = smartAlarmIconData[selected] ?: throw PatchException("Unknown icon choice")
+            val bytes = java.util.Base64.getDecoder().decode(encoded)
+            val dest = resourceFile("res/mipmap-nodpi/smartalarm_custom_icon.webp", false)
+            dest.parentFile.mkdirs()
+            dest.writeBytes(bytes)
+            document("AndroidManifest.xml").use { doc ->
+                launcherEntries(doc.documentElement).forEach {
+                    it.android("icon", "@mipmap/smartalarm_custom_icon")
+                    if (it.tagName == "application" || it.hasAttribute("android:roundIcon"))
+                        it.android("roundIcon", "@mipmap/smartalarm_custom_icon")
+                }
+            }
+        }
+    }
+}
