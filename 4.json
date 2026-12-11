@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-11T00:05:13",
-  "description": "独立パッチ「リストコントローラーの移動先時刻」を追加。ドラッグ中だけ移動先レスの投稿時刻を表示します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/27a0c44325ed8212c781e1dd3689fe630797fb70/chmate-restore-tabs/1.4.136/4.mpp",
+  "created_at": "2026-12-11T00:18:20",
+  "description": "手動再読み込み後に「ここまで読んだ」が見つからない場合は、更新直前のレスと画面内の位置を復元します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/bbd74e4c679981eadf3c006af11e765da926be62/chmate-restore-tabs/1.4.137/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/27a0c44325ed8212c781e1dd3689fe630797fb70/chmate-restore-tabs/1.4.136",
-  "version": "1.4.136"
+  "page_url": "https://github.com/takanawamenntai/a/tree/bbd74e4c679981eadf3c006af11e765da926be62/chmate-restore-tabs/1.4.137",
+  "version": "1.4.137"
 }
