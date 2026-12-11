@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-11T11:41:42",
-  "description": "独立パッチ「ツリー返信の継ぎ足し表示」を追加。開いている間は返信のまとまりを保持し、開き直すと既読側と未読側に整理します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/0260069b98f4f4fe457658eb11a4993b7758aefa/chmate-restore-tabs/1.4.141/4.mpp",
+  "created_at": "2026-12-11T14:18:46",
+  "description": "動画小窓で操作欄が非表示のときに動画面をタップすると、操作欄を復帰させます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/7caa8fdef8be4d19e2c6f20d83702c387d50da59/chmate-restore-tabs/1.4.142/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/0260069b98f4f4fe457658eb11a4993b7758aefa/chmate-restore-tabs/1.4.141",
-  "version": "1.4.141"
+  "page_url": "https://github.com/takanawamenntai/a/tree/7caa8fdef8be4d19e2c6f20d83702c387d50da59/chmate-restore-tabs/1.4.142",
+  "version": "1.4.142"
 }
