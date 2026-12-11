@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-10T23:26:02",
-  "description": "手動再読み込み後に既読目印へ復帰し、末端での自動更新後はツリーの個別既読の記録を一時停止します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/0683d91d1fad9df3fc1f3f951320c1a7e634d289/chmate-restore-tabs/1.4.135/4.mpp",
+  "created_at": "2026-12-11T00:05:13",
+  "description": "独立パッチ「リストコントローラーの移動先時刻」を追加。ドラッグ中だけ移動先レスの投稿時刻を表示します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/27a0c44325ed8212c781e1dd3689fe630797fb70/chmate-restore-tabs/1.4.136/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/0683d91d1fad9df3fc1f3f951320c1a7e634d289/chmate-restore-tabs/1.4.135",
-  "version": "1.4.135"
+  "page_url": "https://github.com/takanawamenntai/a/tree/27a0c44325ed8212c781e1dd3689fe630797fb70/chmate-restore-tabs/1.4.136",
+  "version": "1.4.136"
 }
