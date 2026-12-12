@@ -26,7 +26,7 @@ jobs:
           URL='https://cdn.jsdelivr.net/gh/takanawamenntai/a@main/4.json'
           PURGE='https://purge.jsdelivr.net/gh/takanawamenntai/a@main/4.json'
           # Send only the path of the public manifest; never any repository token.
-          curl --fail --silent --show-error --max-time 30 -X POST "$PURGE" -o /tmp/purge-result.json
+          curl --fail --silent --show-error --max-time 30 "$PURGE" -o /tmp/purge-result.json
           cat /tmp/purge-result.json
           echo
           for attempt in $(seq 1 12); do
@@ -36,5 +36,5 @@ jobs:
             fi
             sleep 5
           done
-          echo "::error::Source CDN still serving stale metadata. GitHub release and original 4.json remain intact."
+          echo "::error::Source CDN still serving stale metadata. 4.json is available from GitHub."
           exit 1
