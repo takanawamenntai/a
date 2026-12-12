@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-12T00:42:03",
-  "description": "手動リロード時に表示済みのツリー返信を「ここまで読んだ」の上に残し、一覧更新後のスクロール位置を復元します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/a313ca1f76b3fe5570908c540564313d783e3550/chmate-restore-tabs/1.4.145/4.mpp",
+  "created_at": "2026-12-12T01:27:12",
+  "description": "画面に表示されたツリーの並びから手動リロード時の栞を決定し、「ツリーで既読」のラベルを削除します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/52f86a27f6d13adbc4afb63ea966eda8cbc1a207/chmate-restore-tabs/1.4.146/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/a313ca1f76b3fe5570908c540564313d783e3550/chmate-restore-tabs/1.4.145",
-  "version": "1.4.145"
+  "page_url": "https://github.com/takanawamenntai/a/tree/52f86a27f6d13adbc4afb63ea966eda8cbc1a207/chmate-restore-tabs/1.4.146",
+  "version": "1.4.146"
 }
