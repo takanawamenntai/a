@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-12T01:27:12",
-  "description": "画面に表示されたツリーの並びから手動リロード時の栞を決定し、「ツリーで既読」のラベルを削除します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/52f86a27f6d13adbc4afb63ea966eda8cbc1a207/chmate-restore-tabs/1.4.146/4.mpp",
+  "created_at": "2026-12-12T01:47:52",
+  "description": "ツリーごとの栞を独立して保存し、過去レスを再掲した場合は呼び戻した返信を継ぎ足し表示の起点にします。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/f5e56baa3d8a99d98aa68aeae9cbd3b2059b2c95/chmate-restore-tabs/1.4.147/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/52f86a27f6d13adbc4afb63ea966eda8cbc1a207/chmate-restore-tabs/1.4.146",
-  "version": "1.4.146"
+  "page_url": "https://github.com/takanawamenntai/a/tree/f5e56baa3d8a99d98aa68aeae9cbd3b2059b2c95/chmate-restore-tabs/1.4.147",
+  "version": "1.4.147"
 }
