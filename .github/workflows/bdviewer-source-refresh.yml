@@ -1,0 +1,45 @@
+name: BDViewerMobile source 6 CDN refresh
+on:
+  push:
+    branches: [main]
+    paths:
+      - '6.json'
+      - '.github/workflows/bdviewer-source-refresh.yml'
+  workflow_run:
+    workflows: ['BDViewerMobile Morphe source 6']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bdviewer-source-6-refresh
+  cancel-in-progress: true
+jobs:
+  refresh:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Refresh public source metadata CDN
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION=$(jq -er .version 6.json)
+          URL='https://cdn.jsdelivr.net/gh/takanawamenntai/a@main/6.json'
+          PURGE='https://purge.jsdelivr.net/gh/takanawamenntai/a@main/6.json'
+          # Send only the path of the public manifest; never any repository token.
+          curl --fail --silent --show-error --max-time 30 -X POST "$PURGE" -o /tmp/purge-result.json
+          cat /tmp/purge-result.json
+          echo
+          for attempt in $(seq 1 12); do
+            if curl --fail --silent --show-error --max-time 20 "$URL" -o /tmp/source6.json && jq -e --arg v "$VERSION" '.version == $v' /tmp/source6.json >/dev/null && diff -q <(jq -S . 6.json) <(jq -S . /tmp/source6.json); then
+              echo "Verified CDN manifest $VERSION"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Source CDN still serving stale metadata. GitHub release and original 6.json remain intact."
+          exit 1
