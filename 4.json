@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-13T08:46:15",
-  "description": "YouTube小窓のドラッグを操作メニュー表示と連動させ、再生中のスレ画像を同じ画面で開きます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/3e9e23f31fe23744b97c6b8041024aaad35712b6/chmate-restore-tabs/1.4.149/4.mpp",
+  "created_at": "2026-12-13T22:27:20",
+  "description": "ツリー返信の継ぎ足し表示で直接のアンカー先を再掲し、返信の階層を維持します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/edf7039fce4214ab0bd204f5e0f852ece7b41c93/chmate-restore-tabs/1.4.150/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/3e9e23f31fe23744b97c6b8041024aaad35712b6/chmate-restore-tabs/1.4.149",
-  "version": "1.4.149"
+  "page_url": "https://github.com/takanawamenntai/a/tree/edf7039fce4214ab0bd204f5e0f852ece7b41c93/chmate-restore-tabs/1.4.150",
+  "version": "1.4.150"
 }
