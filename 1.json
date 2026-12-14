@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-14T03:43:10",
-  "description": "ライブのシーク要求、プレーヤーへの断片の流入、映像と音声の読み出しを診断。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch46.mpp",
+  "created_at": "2026-12-14T04:13:00",
+  "description": "デコーダーに渡った映像・音声の時刻、再生位置のジャンプ、断片診断の失敗理由を記録。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch47.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/blob/main/1.json",
-  "version": "1.0.0-dev.79-watch.46"
+  "version": "1.0.0-dev.79-watch.47"
 }
