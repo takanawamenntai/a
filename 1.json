@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-14T00:52:56",
   "description": "既存のStreamClockパッチに、再生リストとオフライン保存・再生の診断ログを追加。診断は初期状態でオフ。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/1.mpp",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/5cad0924a26d01621e909fd0b52b51d6e1ff22e5/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/blob/main/1.json",
   "version": "1.0.0-dev.79-watch.41"
