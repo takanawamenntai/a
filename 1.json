@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-14T22:26:41",
-  "description": "独立した「00 診断ログ」でライブ冒頭の音声・映像断片（seq=0/1）の応答を確認します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch59.mpp",
+  "created_at": "2026-12-14T23:09:46",
+  "description": "長押しで視聴箇所録画を切り替え。視聴履歴を独立表示し、保存した区間のサムネイル・元動画の位置・時刻を表示します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch60.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/blob/main/1.json",
-  "version": "1.0.0-dev.79-watch.59"
+  "version": "1.0.0-dev.79-watch.60"
 }
