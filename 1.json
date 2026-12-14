@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-14T02:35:12",
-  "description": "再生リスト診断ボタンを押すと診断ログの表示時に落ちる問題を修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch43.mpp",
+  "created_at": "2026-12-14T02:45:47",
+  "description": "ライブのメディア受信区間、再生位置、サーバーのシーク指示を診断。診断パッチは既定で有効。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch44.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/blob/main/1.json",
-  "version": "1.0.0-dev.79-watch.43"
+  "version": "1.0.0-dev.79-watch.44"
 }
