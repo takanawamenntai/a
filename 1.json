@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-14T22:23:06",
-  "description": "独立項目「00 診断ログ」で、再生と別にMorpheのライブ取得経路を診断。ダウンロード長押しの開発メニューから実行できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch58.mpp",
+  "created_at": "2026-12-14T22:26:41",
+  "description": "独立した「00 診断ログ」でライブ冒頭の音声・映像断片（seq=0/1）の応答を確認します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/main/downloads/streamclock-morphe-watch59.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/blob/main/1.json",
-  "version": "1.0.0-dev.79-watch.58"
+  "version": "1.0.0-dev.79-watch.59"
 }
