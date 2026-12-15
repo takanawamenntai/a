@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-15T02:48:46",
-  "description": "非表示のNGレスに連鎖した子・孫レスも一覧とツリーから非表示にします。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.154/4.mpp",
+  "created_at": "2026-12-15T22:00:35",
+  "description": "NGワードからワッチョイ・ID経由で非表示になったレスにも連鎖非表示を適用します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.155/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.154",
-  "version": "1.4.154"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.155",
+  "version": "1.4.155"
 }
