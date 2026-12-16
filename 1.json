@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-16T10:56:22",
-  "description": "再生リストごとの連続再生のYouTubeバージョン制限を解除。拡張ファイルの参照先を修正し、画面と再生処理の検出方法を追加。",
+  "created_at": "2026-12-16T11:27:16",
+  "description": "「PiP 拡大範囲の選択」を追加。虫眼鏡から位置を選んで1〜10倍に拡大。動画切り替えで等倍に戻ります。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.70"
+  "version": "1.0.0-dev.79-watch.71"
 }
