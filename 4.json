@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-16T06:38:01",
-  "description": "GIFの4分割表示を改善。YouTubeの公開プレビューが利用できる場合は指定時刻に近い画像と4分割サムネイルを表示。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.160/4.mpp",
+  "created_at": "2026-12-16T12:08:15",
+  "description": "ツリー全体表示で既読・未読による親レスの再掲を抑え、重複した親子をまとめます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.161/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.160",
-  "version": "1.4.160"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.161",
+  "version": "1.4.161"
 }
