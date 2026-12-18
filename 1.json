@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-18T05:37:20",
-  "description": "連続録画を1区間にまとめて表示・再生。YouTubeのPiP操作を維持し、拡大画面の起動方法を修正。",
+  "created_at": "2026-12-18T06:04:00",
+  "description": "視聴録画の時刻をマイクロ秒で保持。結合時の累積誤差と音声・映像の開始位置のずれを抑制。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.76"
+  "version": "1.0.0-dev.79-watch.77"
 }
