@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-18T06:23:58",
-  "description": "動画切替・次回起動時に録画を自動結合。元の録画を残し、映像・音声と長さを確認して保存。結合再生バーを全区間共通化。",
+  "created_at": "2026-12-18T23:13:53",
+  "description": "視聴中は映像・音声と時刻を記録し、区間終了時に動画化。4秒ごとの動画分割を廃止。破損検出と次回起動時の復元に対応。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.79"
+  "version": "1.0.0-dev.79-watch.80"
 }
