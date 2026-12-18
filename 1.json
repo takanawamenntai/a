@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-18T23:13:53",
-  "description": "視聴中は映像・音声と時刻を記録し、区間終了時に動画化。4秒ごとの動画分割を廃止。破損検出と次回起動時の復元に対応。",
+  "created_at": "2026-12-18T23:41:08",
+  "description": "PiPの拡大ボタンのタップ処理を変更。範囲選択が開かない場合は中央2倍と等倍を切り替えます。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.80"
+  "version": "1.0.0-dev.79-watch.81"
 }
