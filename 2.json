@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-19T22:21:04",
-  "description": "視聴履歴とチャプターに配信ジャンルを追加。同一チャンネルの同ジャンル配信を表示し、ジャンル未登録なら似たタイトルを検索。",
+  "created_at": "2026-12-19T22:29:01",
+  "description": "概要欄の末尾に同じチャンネルの同ジャンル配信を横並びで表示。再生中の動画を中央に配置し、ジャンル未登録なら似たタイトルを表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.82"
+  "version": "1.0.0-dev.79-watch.83"
 }
