@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-19T23:48:57",
-  "description": "ジャンル名を表示。アカウント履歴からYouTubeの視聴進捗を手動反映し、端末の記録と分けて表示。PiPの虫眼鏡から拡大範囲の選択画面を直接開きます。",
+  "created_at": "2026-12-20T23:56:43",
+  "description": "同じ動画の音量を維持し、別動画で100%に戻します。音量ボタン長押しとPiPでミュート切替。音量バーは調整完了か外側タップまで表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.85"
+  "version": "1.0.0-dev.79-watch.86"
 }
