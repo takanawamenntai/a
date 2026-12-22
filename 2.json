@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-22T00:17:58",
-  "description": "チャンネルの再生リストタブにメンバー限定一覧へのショートカットを追加。動画下の横スワイプ枠で入会案内を飛ばし、チャットのリプレイを優先します。",
+  "created_at": "2026-12-22T00:43:46",
+  "description": "PiPで再生・一時停止を最優先に変更。3枠の端末では音声のみの再生を拡大画面から選択できます。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.88"
+  "version": "1.0.0-dev.79-watch.89"
 }
