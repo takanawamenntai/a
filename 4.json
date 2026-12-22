@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-21T21:40:47",
-  "description": "JPNKNの単独レスメニューで日別ID・週別ワッチョイを優先。NG一覧の期間付きNGタブで日付と板を確認・解除。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.164/4.mpp",
+  "created_at": "2026-12-22T00:15:15",
+  "description": "Haiagaru 1.84.0のMEGA自動同期に対応。ChMate離脱時の同期でWi-Fi限定設定を反映。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.165/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.164",
-  "version": "1.4.164"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.165",
+  "version": "1.4.165"
 }
