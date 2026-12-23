@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-23T03:21:17",
-  "description": "末尾で新着レスが追加された後にツリー既読判定が停止し続ける不具合を修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.169/4.mpp",
+  "created_at": "2026-12-23T13:46:15",
+  "description": "本文のメディア直リンクの短いタップと、更新時の4分割画像の表示を改善。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.170/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.169",
-  "version": "1.4.169"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.170",
+  "version": "1.4.170"
 }
