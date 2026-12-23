@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-23T14:31:29",
-  "description": "ツリーの初回既読後も返信の表示位置を維持し、更新時に同じ位置に入るツリーの順番を修正。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.171/4.mpp",
+  "created_at": "2026-12-23T14:36:38",
+  "description": "ツリー継ぎ足し位置を再表示親・既読境界に合わせ、返信の欠落防止と階層診断を追加。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.172/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.171",
-  "version": "1.4.171"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.172",
+  "version": "1.4.172"
 }
