@@ -1,8 +1,9 @@
 {
-  "created_at": "2026-12-24T21:33:17",
-  "description": "BDViewerMobile Base v1 用。内部ビューアとURL更新機能を統合。初回はMorpheで適用。",
-  "download_url": "https://github.com/takanawamenntai/a/releases/download/bdviewer-6-v1.9.27/6.mpp",
+  "zip_sha256": "d21ea31ccc3a351939887c436a2d85fa9a99a968e8642629b1466d828ee85f6d",
+  "created_at": "2026-12-24T21:40:10",
+  "description": "BDViewerMobile Base v1 用。起動時の自動更新対応。初回はMorpheで適用。",
+  "download_url": "https://github.com/takanawamenntai/a/releases/download/bdviewer-6-v1.9.28/6.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/releases/tag/bdviewer-6-v1.9.27",
-  "version": "1.9.27"
+  "page_url": "https://github.com/takanawamenntai/a/releases/tag/bdviewer-6-v1.9.28",
+  "version": "1.9.28"
 }
