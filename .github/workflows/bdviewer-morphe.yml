@@ -42,6 +42,7 @@ jobs:
               assert not path.is_absolute() and '..' not in path.parts
               dest=root.joinpath(*path.parts)
               dest.parent.mkdir(parents=True,exist_ok=True)
+              if name=='UrlUpdate.java': content=content.replace('__BUNDLE__',p['version'])
               dest.write_text(content,encoding='utf-8')
           PY
       - name: Build internal viewer assets
@@ -100,6 +101,8 @@ jobs:
               assert z.read('extensions/bdurl.mpe') == open('bdviewer-morphe/work/dex/classes.dex','rb').read()
               assert b'UrlUpdate;' in z.read('classes.dex')
               assert b'6.json' in z.read('extensions/bdurl.mpe')
+              assert b'startup' in z.read('classes.dex') and b'startup' in z.read('extensions/bdurl.mpe')
+              assert b'__BUNDLE__' not in z.read('extensions/bdurl.mpe')
               for n in ['hybrid.html','hybrid.js','quick.js','mira.js','original-layout.css','mira-layout.css']:
                   assert 'bdviewer/'+n in names, n
           PY
@@ -115,11 +118,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 - <<'PY'
-          import json,datetime,pathlib
+          import json,datetime,pathlib,hashlib
           p=json.loads(pathlib.Path('bdviewer-morphe/payload.json').read_text())
           v=p['version']; tag='bdviewer-6-v'+v
           base='https://github.com/takanawamenntai/a/releases'
-          metadata={'created_at':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S'),'description':'BDViewerMobile Base v1 用。内部ビューアとURL更新機能を統合。初回はMorpheで適用。','download_url':base+'/download/'+tag+'/6.mpp','signature_download_url':'','page_url':base+'/tag/'+tag,'version':v}
+          metadata={'zip_sha256':hashlib.sha256(pathlib.Path('/tmp/BDViewerMobile-patch-v'+v+'.zip').read_bytes()).hexdigest(),'created_at':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S'),'description':'BDViewerMobile Base v1 用。起動時の自動更新対応。初回はMorpheで適用。','download_url':base+'/download/'+tag+'/6.mpp','signature_download_url':'','page_url':base+'/tag/'+tag,'version':v}
           pathlib.Path('6.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n')
           PY
           git add 6.json
