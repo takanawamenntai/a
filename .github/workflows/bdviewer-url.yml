@@ -1,0 +1,85 @@
+name: BDViewerMobile Morphe source 7
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'bdviewer-url/payload.json'
+      - '.github/workflows/bdviewer-url.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  packages: read
+concurrency:
+  group: bdviewer-url-7
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.7.1'
+      - name: Materialize source
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,re
+          p=json.loads(pathlib.Path('bdviewer-url/payload.json').read_text())
+          assert re.fullmatch(r'\d+\.\d+\.\d+',p['version'])
+          root=pathlib.Path('bdviewer-url/work')
+          for name,content in p['files'].items():
+              path=pathlib.PurePosixPath(name)
+              assert not path.is_absolute() and '..' not in path.parts
+              dest=root.joinpath(*path.parts)
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              dest.write_text(content,encoding='utf-8')
+          PY
+      - name: Build Android extension and patch
+        working-directory: bdviewer-url/work
+        run: |
+          set -eu
+          SDK="$ANDROID_HOME"
+          JAR=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
+          D8=$(find "$SDK/build-tools" -name d8 | sort -V | tail -1)
+          mkdir -p classes dex morphe/patches/src/main/resources/extensions
+          javac --release 8 -classpath "$JAR" -d classes UrlUpdate.java
+          "$D8" --lib "$JAR" --min-api 26 --output dex $(find classes -name '*.class')
+          cp dex/classes.dex morphe/patches/src/main/resources/extensions/bdurl.mpe
+          cd morphe
+          gradle :patches:buildAndroid --no-daemon
+          cp "$(find patches/build/libs -name '*.mpp' | head -1)" /tmp/7.mpp
+          unzip -t /tmp/7.mpp
+          unzip -p /tmp/7.mpp extensions/bdurl.mpe | cmp - ../dex/classes.dex
+          unzip -p /tmp/7.mpp classes.dex > /tmp/patch.dex
+          test -s /tmp/patch.dex
+      - name: Publish URL patch
+        run: |
+          gh release create bdviewer-url-v1.0.0 /tmp/7.mpp --target "$GITHUB_SHA" --title "BDViewerMobile URL update 1.0.0" --notes "Source 7 for Base v1. Viewer updates use source 6." --latest=false
+      - name: Update source 7 after successful release
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 - <<'PY'
+          import json,datetime,pathlib
+          p=json.loads(pathlib.Path('bdviewer-url/payload.json').read_text())
+          v=p['version']; tag='bdviewer-url-v'+v
+          base='https://github.com/takanawamenntai/a/releases'
+          metadata={'created_at':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S'),'description':'BDViewerMobile Base v1 用。URL更新メニュー追加用。','download_url':base+'/download/'+tag+'/7.mpp','signature_download_url':'','page_url':base+'/tag/'+tag,'version':v}
+          pathlib.Path('7.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git add 7.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update BDViewerMobile Morphe source 7"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
