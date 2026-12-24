@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-24T15:30:33",
-  "description": "ライブ一時保存（冒頭から）を追加。保存の進捗表示と再試行、連続する映像・音声の時刻補正を修正。",
+  "created_at": "2026-12-24T16:23:32",
+  "description": "ライブ一時保存は画面移動なし。オフライン画面右下に進捗を表示。タップで保存一覧、保存中の長押しで中止確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.91"
+  "version": "1.0.0-dev.79-watch.92"
 }
