@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-24T16:53:15",
-  "description": "オフライン画面右下から旧ライブ一時保存一覧を開き、選択したMP4をDownload/StreamClockへ書き出せます。元の録画は保持。",
+  "created_at": "2026-12-24T21:15:32",
+  "description": "RVX版のバージョン更新。Morphe専用の01保存ボタンパッチは対象外。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.94"
+  "version": "1.0.0-dev.79-watch.95"
 }
