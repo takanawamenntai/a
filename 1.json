@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-24T16:41:57",
-  "description": "診断版。通常の保存操作をMorphe標準に戻し、21.35.448の転送量を記録。標準でのライブ冒頭取得は未実装。旧方式は保存ボタン長押しから。",
+  "created_at": "2026-12-24T16:53:15",
+  "description": "オフライン画面右下から旧ライブ一時保存一覧を開き、選択したMP4をDownload/StreamClockへ書き出せます。元の録画は保持。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.93"
+  "version": "1.0.0-dev.79-watch.94"
 }
