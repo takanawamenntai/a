@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-24T21:15:32",
-  "description": "01 一時保存・ライブ冒頭録画を追加。再生中の↓は通常動画でMorpheアプリ内保存、ライブは独自録画。︙からもライブ冒頭録画。",
+  "created_at": "2026-12-25T01:16:11",
+  "description": "21.35.448のオフライン画面上部にライブ一時保存の入口を追加。文字検索を廃止し、録画一覧の読み込みをバックグラウンドに移行。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.95"
+  "version": "1.0.0-dev.79-watch.96"
 }

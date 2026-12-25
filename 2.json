@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-24T21:15:32",
-  "description": "RVX版のバージョン更新。Morphe専用の01保存ボタンパッチは対象外。",
+  "created_at": "2026-12-25T01:16:11",
+  "description": "録画一覧読み込みをバックグラウンドに移行。オフライン画面を一覧IDで検出。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.95"
+  "version": "1.0.0-dev.79-watch.96"
 }
