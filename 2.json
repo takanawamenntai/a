@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T02:51:38",
-  "description": "オフラインに録画を横並び表示。タップで再生、長押しで書き出し。",
+  "created_at": "2026-12-25T02:56:13",
+  "description": "オフライン上部の録画をタップで再生、長押しで書き出し。新規ライブ一時保存で取得できた概要欄・開始時刻・画面上のチャットとコメントを端末内に保存。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.97"
+  "version": "1.0.0-dev.79-watch.98"
 }
