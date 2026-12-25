@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T05:13:02",
-  "description": "アーカイブ一時保存時に公開コメント・チャットリプレイの取得を試行。チャプターから表示・再取得。ライブ中の画面読み取りは停止。",
+  "created_at": "2026-12-25T05:25:56",
+  "description": "ライブ録画確定後に配信終了を確認し、チャットリプレイとコメントを取得。通常動画・アーカイブも保存時に取得。リプレイ準備中は再確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.99"
+  "version": "1.0.0-dev.79-watch.100"
 }

@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T05:13:02",
-  "description": "ライブ中の画面読み取りを停止。アーカイブ保存時の自動取得はMorphe用。",
+  "created_at": "2026-12-25T05:25:56",
+  "description": "ライブ録画の終了後取得と再確認処理を更新。通常動画の保存連動はMorphe用。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.99"
+  "version": "1.0.0-dev.79-watch.100"
 }
