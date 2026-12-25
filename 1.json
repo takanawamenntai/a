@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T07:21:06",
-  "description": "ライブ録画のローカル再生画面を更新。YouTubeの操作部品を利用し、映像内シーク・全画面・再開位置保存に対応。再生エンジンはVideoView。",
+  "created_at": "2026-12-25T07:51:13",
+  "description": "ライブ録画の再生画面にタイトル・概要欄・チャット・コメント、ミニプレーヤーとPiPを追加。サムネイルに赤い進捗バーと視聴位置・視聴済みを表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.101"
+  "version": "1.0.0-dev.79-watch.102"
 }
