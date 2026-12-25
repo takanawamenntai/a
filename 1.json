@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T10:16:45",
-  "description": "MicroGをオンにしたままDVR長押しでこのライブだけAndroid VR DASHを試す。準備後2分以内に同じ配信を開き直してください。実機未確認。",
+  "created_at": "2026-12-25T21:24:25",
+  "description": "オフライン画面の録画を縦並びに変更。アーカイブのチャット・コメント再取得、時刻リンクを追加。録画再生は独自プレーヤー。実機未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.105"
+  "version": "1.0.0-dev.79-watch.107"
 }
