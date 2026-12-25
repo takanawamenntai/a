@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T01:16:11",
-  "description": "録画一覧読み込みをバックグラウンドに移行。オフライン画面を一覧IDで検出。",
+  "created_at": "2026-12-25T02:51:38",
+  "description": "オフラインに録画を横並び表示。タップで再生、長押しで書き出し。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.96"
+  "version": "1.0.0-dev.79-watch.97"
 }
