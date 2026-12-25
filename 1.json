@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T05:25:56",
-  "description": "ライブ録画確定後に配信終了を確認し、チャットリプレイとコメントを取得。通常動画・アーカイブも保存時に取得。リプレイ準備中は再確認。",
+  "created_at": "2026-12-25T07:21:06",
+  "description": "ライブ録画のローカル再生画面を更新。YouTubeの操作部品を利用し、映像内シーク・全画面・再開位置保存に対応。再生エンジンはVideoView。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.100"
+  "version": "1.0.0-dev.79-watch.101"
 }

@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T05:25:56",
-  "description": "ライブ録画の終了後取得と再確認処理を更新。通常動画の保存連動はMorphe用。",
+  "created_at": "2026-12-25T07:21:06",
+  "description": "ライブ録画のローカル再生画面を更新。YouTubeの操作部品を利用し、映像内シーク・全画面・再開位置保存に対応。再生エンジンはVideoView。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.100"
+  "version": "1.0.0-dev.79-watch.101"
 }
