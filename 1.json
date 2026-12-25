@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T07:51:13",
-  "description": "ライブ録画の再生画面にタイトル・概要欄・チャット・コメント、ミニプレーヤーとPiPを追加。サムネイルに赤い進捗バーと視聴位置・視聴済みを表示。",
+  "created_at": "2026-12-25T10:06:32",
+  "description": "Morphe MicroG偽装時にライブのシーク補正を自動適用。最新位置に戻される場合はDVR長押しで従来方式へ切り替え可能（再起動が必要）。実機未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.102"
+  "version": "1.0.0-dev.79-watch.104"
 }
