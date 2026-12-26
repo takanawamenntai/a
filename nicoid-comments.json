@@ -1,0 +1,9 @@
+{
+  "name": "nicoid Re Custom Patches",
+  "version": "1.10.4-local-pip.2",
+  "created_at": "2026-12-27T08:28:08+09:00",
+  "description": "## 1.10.4-local-pip.2\n\n### New features\n\n- Wrap ordinary comment list entries by default\n- Automatically keep repeated characters and phrases on one line, with a configurable repetition threshold\n- Add editable regular-expression exceptions for single-line comment display\n- Preserve expanded comment entries while scrolling through the current comment data\n\nIncludes the previous custom Android picture-in-picture addition for nicoid 6.49.\n",
+  "download_url": "https://github.com/takanawamenntai/a/releases/download/nicoid-comments-v1.10.4-local-pip.2/nicoid-comments.mpp",
+  "signature_download_url": "",
+  "page_url": "https://github.com/takanawamenntai/a/releases/tag/nicoid-comments-v1.10.4-local-pip.2"
+}

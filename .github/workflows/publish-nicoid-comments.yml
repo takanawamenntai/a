@@ -1,0 +1,70 @@
+name: Publish nicoid comment wrapping and PiP
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'nicoid-comments/**'
+      - 'nicoid-comments.mpp'
+      - 'nicoid-comments.json'
+      - '.github/workflows/publish-nicoid-comments.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nicoid-comments-release
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Verify the published input and comment policy
+        run: |
+          set -euo pipefail
+          sha256sum -c nicoid-comments/bundle.sha256
+          (cd nicoid-comments && sha256sum -c baseline.sha256)
+          mkdir -p /tmp/nicoid-tests
+          javac --release 8 -d /tmp/nicoid-tests nicoid-comments/src/e/e/a/CommentWrapRules.java nicoid-comments/tests/e/e/a/CommentWrapRulesTest.java
+          java -cp /tmp/nicoid-tests e.e.a.CommentWrapRulesTest
+      - name: Verify DEX hooks and retained PiP implementation
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/nicoid-tools
+          for artifact in \
+            org/smali/baksmali/2.5.2/baksmali-2.5.2 \
+            org/smali/dexlib2/2.5.2/dexlib2-2.5.2 \
+            org/smali/util/2.5.2/util-2.5.2 \
+            com/beust/jcommander/1.64/jcommander-1.64 \
+            com/google/guava/guava/27.1-android/guava-27.1-android; do
+            curl --fail --location --retry 3 "https://repo.maven.apache.org/maven2/$artifact.jar" -o "/tmp/nicoid-tools/${artifact##*/}.jar"
+          done
+          python3 nicoid-comments/verify.py nicoid-comments.mpp --smali-classpath '/tmp/nicoid-tools/*'
+      - name: Prepare the corresponding source archive
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile
+          root = Path('nicoid-comments')
+          with zipfile.ZipFile('/tmp/nicoid-Re-1.10.4-local-pip.2-source.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+              for path in sorted(root.rglob('*')):
+                  if path.is_file() and '__pycache__' not in path.parts:
+                      z.write(path, Path('nicoid-comments') / path.relative_to(root))
+          PY
+      - name: Publish a new release and verify its download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=nicoid-comments-v1.10.4-local-pip.2
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo 'The version already exists. Its assets will not be overwritten.'
+            exit 1
+          fi
+          gh release create "$tag" --target "$GITHUB_SHA" --title 'nicoid Re custom 1.10.4-local-pip.2' --notes-file nicoid-comments/release-notes.md nicoid-comments.mpp nicoid-comments.json /tmp/nicoid-Re-1.10.4-local-pip.2-source.zip
+          mkdir -p /tmp/nicoid-release-check
+          gh release download "$tag" --pattern nicoid-comments.mpp --dir /tmp/nicoid-release-check
+          cmp nicoid-comments.mpp /tmp/nicoid-release-check/nicoid-comments.mpp
