@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T21:24:25",
-  "description": "watch.105ベースの更新。オフライン表示改善はMorphe向け。",
+  "created_at": "2026-12-26T23:19:42",
+  "description": "Morphe・RVXの視聴区間を統合。両アプリの「視聴途中」→歯車→「Morphe・RVX の視聴区間を共有」で同じフォルダを選択。既存履歴の取り込みと未視聴合計表示。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.107"
+  "version": "1.0.0-dev.79-watch.108"
 }
