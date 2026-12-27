@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T22:35:52",
-  "description": "Morphe用。YouTube 21.40.166で「00 診断ログ」がOfflineCommand216の照合に失敗する問題を修正。オフライン操作を個別に検出し、見つからない項目は診断画面に「未検出」と表示します。21.40.166は試験対応です。",
+  "created_at": "2026-12-27T23:29:24",
+  "description": "Morphe用。「チャットのリプレイを先頭に表示」で、動画下の横スワイプ枠からチャンネルの入会案内を削除。チャット（リプレイ含む）→ コメント → Gemini（質問する）の順で表示し、提供されていない項目は詰めます。YouTube 21.40.166は実機未確認です。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.118"
+  "version": "1.0.0-dev.79-watch.119"
 }

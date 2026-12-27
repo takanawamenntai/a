@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T22:35:52",
-  "description": "RVX/anddea用。共有の診断表示を更新。今回の「00 診断ログ」の照合修正はMorphe版のみで、RVX版のパッチ項目はwatch.117と同じです。",
+  "created_at": "2026-12-27T23:29:24",
+  "description": "RVX/anddea用。「チャットのリプレイを先頭に表示」で、動画下の横スワイプ枠からチャンネルの入会案内を削除。チャット（リプレイ含む）→ コメント → Gemini（質問する）の順で表示し、提供されていない項目は詰めます。YouTube 21.40.166は実機未確認です。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.118"
+  "version": "1.0.0-dev.79-watch.119"
 }
