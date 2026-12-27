@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T11:19:09",
-  "description": "Morphe用。「他アプリのPiP中は横長小窓」を選ぶとPatcher 2.9.1でAPKの書き出しが失敗する問題（streamclock_pip_help）を修正。既存のstrings.xmlに説明文を追加します。watch.115のDVR・待機枠・小窓の動作は維持。テスト用APKで検証、YouTube実機は未確認。",
+  "created_at": "2026-12-27T12:22:37",
+  "description": "Morphe用。microGでDVRシーク後に最新へ戻された場合、同じ視聴画面で過去の映像と音声の再生を試みます。自動の開き直しを廃止。取得できる範囲は配信によります。「配信一覧」→「小窓設定」または「配信一覧」長押しで、ユーザー補助の設定へ移動できます。接続状態・PiP検出・前回の切り替え結果を表示。ホームへの移動中にPiPが一時的に見えない場合は再確認します。横長小窓は該当パッチの適用とユーザー補助の有効化が必要です。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.116"
+  "version": "1.0.0-dev.79-watch.117"
 }
