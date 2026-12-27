@@ -10,7 +10,9 @@ git checkout --quiet 0283b59bd1eb67e83b82853787ae75542b177ec4
 sed -i 's/^morphe-patcher = ".*"/morphe-patcher = "2.6.0"/; s/^smali = ".*"/smali = "5a5249e22f"/' gradle/libs.versions.toml
 find patches/src/main/kotlin -name '*.kt' ! -path '*/util/*' -delete
 mkdir -p patches/src/main/kotlin/app/smartalarm/patches
-cp "$ROOT/SmartAlarmWidgetPatch.kt" patches/src/main/kotlin/app/smartalarm/patches/
+cp "$ROOT/SmartAlarmWidgetPatch.kt" "$ROOT/SmartAlarmBandPatch.kt" patches/src/main/kotlin/app/smartalarm/patches/
+mkdir -p extensions/extension/src/main/java/app/smartalarm/extension
+cp "$ROOT/BandAlarmBridge.java" extensions/extension/src/main/java/app/smartalarm/extension/
 python3 - "$ROOT" <<'PY'
 import base64, hashlib, pathlib, sys
 root = pathlib.Path(sys.argv[1])
@@ -40,9 +42,9 @@ out = pathlib.Path("patches/src/main/kotlin/app/smartalarm/patches/SmartAlarmIco
 out.write_text('package app.smartalarm.patches\n\ninternal val smartAlarmIconData = mapOf(\n' + ''.join('    "' + key + '" to "' + data + '",\n' for key, data in icons.items()) + ')\n')
 print("Verified all eight generated icons (64x64 WebP)")
 PY
-sed -i 's/group = "app.template"/group = "app.smartalarm"/; s/UserXYZ Patches/Smart Alarm Widget Patches/; s/Patches for apps I like/2x2 widget and app identity/; s/Awesome dev/takanawamenntai/; s#git@github.com:UserXYZ/morphe-patches.git#https://github.com/takanawamenntai/a#' patches/build.gradle.kts
+sed -i 's/group = "app.template"/group = "app.smartalarm"/; s/UserXYZ Patches/Smart Alarm Widget Patches/; s/Patches for apps I like/2x2 widget, app identity and Band 10 stop/; s/Awesome dev/takanawamenntai/; s#git@github.com:UserXYZ/morphe-patches.git#https://github.com/takanawamenntai/a#' patches/build.gradle.kts
 chmod +x gradlew
-./gradlew --no-daemon -Pversion="${PATCH_VERSION:-1.0.4}" buildAndroid
+./gradlew --no-daemon -Pversion="${PATCH_VERSION:-1.0.5}" buildAndroid
 mapfile -t files < <(find patches/build -type f -name '*.mpp')
 printf '%s\n' "${files[@]}"
 test "${#files[@]}" -eq 1
