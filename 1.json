@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T08:36:55",
-  "description": "Morphe＋microGの強制DVRで30分の制限を撤廃。最新に戻されたときは同じ配信の指定位置で再試行し、必要に応じて時刻を確認した映像と音声を短い区間ずつ再生します。DVR長押しに「配信の冒頭から再生」を追加。配信側に過去のデータが残っている場合に限ります。実機未確認。",
+  "created_at": "2026-12-27T11:19:09",
+  "description": "Morphe用。「他アプリのPiP中は横長小窓」を選ぶとPatcher 2.9.1でAPKの書き出しが失敗する問題（streamclock_pip_help）を修正。既存のstrings.xmlに説明文を追加します。watch.115のDVR・待機枠・小窓の動作は維持。テスト用APKで検証、YouTube実機は未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.115"
+  "version": "1.0.0-dev.79-watch.116"
 }

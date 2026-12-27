@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T08:36:55",
-  "description": "RVX/anddea用。共通部分をwatch.115に同期。配信待機枠の再生復帰と他アプリのPiP中に横長小窓へ移る機能を継続。今回のmicroG向けDVR再試行はMorphe版が対象です。",
+  "created_at": "2026-12-27T11:19:09",
+  "description": "RVX/anddea用。「他アプリのPiP中は横長小窓」を選ぶとPatcher 2.9.1でAPKの書き出しが失敗する問題（streamclock_pip_help）を修正。既存のstrings.xmlに説明文を追加します。watch.115のDVR・待機枠・小窓の動作は維持。テスト用APKで検証、YouTube実機は未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.115"
+  "version": "1.0.0-dev.79-watch.116"
 }
