@@ -1,0 +1,27 @@
+name: Publish StreamClock watch.111
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-streamclock-watch111.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify bundles and publish release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          echo '886feb0e226e92899aaa9a49986c6fa6c13b4df0f422b04bc3bda445ea2673d7  1.mpp' | sha256sum -c -
+          echo 'beb9166a581833a0758bd7916e636e74d07cfc93901596cbbd00c50388c4f49e  2.mpp' | sha256sum -c -
+          gh release view x >/dev/null
+          gh release upload x 1.mpp 2.mpp --clobber
+          mkdir verify
+          gh release download x -p 1.mpp -p 2.mpp -D verify
+          cmp 1.mpp verify/1.mpp
+          cmp 2.mpp verify/2.mpp
+          sha256sum verify/*.mpp
+          wc -c verify/*.mpp
