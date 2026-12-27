@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T07:19:47",
-  "description": "待機枠の配信開始後、再生が進まない場合にPiP・フローティング内で同じ枠の再読み込みを試みます。他アプリのPiP中にホームへ戻る際の横長小窓切り替えを改善。任意パッチ「他アプリのPiP中は横長小窓」とユーザー補助「StreamClock 小窓」が必要です。MorpheのDVR診断に元の範囲と補正後の秒数を表示。実機未確認。",
+  "created_at": "2026-12-27T08:36:55",
+  "description": "Morphe＋microGの強制DVRで30分の制限を撤廃。最新に戻されたときは同じ配信の指定位置で再試行し、必要に応じて時刻を確認した映像と音声を短い区間ずつ再生します。DVR長押しに「配信の冒頭から再生」を追加。配信側に過去のデータが残っている場合に限ります。実機未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.114"
+  "version": "1.0.0-dev.79-watch.115"
 }
