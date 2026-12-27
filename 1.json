@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-26T23:53:02",
-  "description": "視聴途中の一覧をページ単位で固定。別アプリの再生中も並びとスクロール位置を維持し、次のページで共有区間を再取得。",
+  "created_at": "2026-12-27T03:30:22",
+  "description": "待機枠の配信開始確認・自動再読み込み、待機中のPiP（Android 12以降）、視聴途中一覧に視聴済み・未視聴の区間バーを追加。実機未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.109"
+  "version": "1.0.0-dev.79-watch.110"
 }
