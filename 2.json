@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T06:33:47",
-  "description": "配信一覧のアーカイブで動画時間をサムネイル右下に表示。フローティングは縦長で通常表示、横長で再生中のみショートカットを非表示。PiPでは非表示。実機未確認。",
+  "created_at": "2026-12-27T06:53:23",
+  "description": "配信待機中のPiP移行と、配信開始後に再生が進まない場合の再読み込みを改善。任意パッチ「他アプリのPiP中は横長小窓」を追加。使用時はユーザー補助の「StreamClock 小窓」も有効にしてください。小窓への自動移行は端末依存、実機未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.112"
+  "version": "1.0.0-dev.79-watch.113"
 }
