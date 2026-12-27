@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T06:53:23",
-  "description": "配信待機中のPiP移行と、配信開始後に再生が進まない場合の再読み込みを改善。任意パッチ「他アプリのPiP中は横長小窓」を追加。使用時はユーザー補助の「StreamClock 小窓」も有効にしてください。小窓への自動移行は端末依存、実機未確認。",
+  "created_at": "2026-12-27T07:19:47",
+  "description": "待機枠の配信開始後、再生が進まない場合にPiP・フローティング内で同じ枠の再読み込みを試みます。他アプリのPiP中にホームへ戻る際の横長小窓切り替えを改善。任意パッチ「他アプリのPiP中は横長小窓」とユーザー補助「StreamClock 小窓」が必要です。MorpheのDVR診断に元の範囲と補正後の秒数を表示。実機未確認。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.113"
+  "version": "1.0.0-dev.79-watch.114"
 }
