@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T12:22:37",
-  "description": "RVX/anddea用。「配信一覧」→「小窓設定」または「配信一覧」長押しで、ユーザー補助の設定へ移動できます。接続状態・PiP検出・前回の切り替え結果を表示。ホームへの移動中にPiPが一時的に見えない場合は再確認します。横長小窓は該当パッチの適用とユーザー補助の有効化が必要です。",
+  "created_at": "2026-12-27T22:35:52",
+  "description": "RVX/anddea用。共有の診断表示を更新。今回の「00 診断ログ」の照合修正はMorphe版のみで、RVX版のパッチ項目はwatch.117と同じです。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.117"
+  "version": "1.0.0-dev.79-watch.118"
 }
