@@ -1,12 +1,5 @@
 name: Publish nicoid comment wrapping and PiP
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'nicoid-comments/**'
-      - 'nicoid-comments.mpp'
-      - 'nicoid-comments.json'
-      - '.github/workflows/publish-nicoid-comments.yml'
   workflow_dispatch:
 permissions:
   contents: write
