@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T20:46:44",
-  "description": "動画ポップアップのシークバーを下中央の「閉じる」のすぐ上に戻しました。オーバーレイ表示を維持し、窓を縮めたときは再生ボタンと重ならないように配置します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.180/4.mpp",
+  "created_at": "2026-12-28T06:42:18",
+  "description": "スレの自動更新で5秒を選んでも10秒以上になる問題を修正。5秒設定では前回の取得開始から次の更新を計算し、新着なしでも間隔を延ばしません。10秒以上の設定・エラー時の処理・板の自動取得は従来どおりです。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.181/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.180",
-  "version": "1.4.180"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.181",
+  "version": "1.4.181"
 }
