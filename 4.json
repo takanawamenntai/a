@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-28T06:50:24",
-  "description": "スレの自動更新に1秒・2秒・3秒・4秒を追加。1〜5秒は前回の取得開始を基準にし、新着なしでも間隔を延ばしません。通信中は完了を待ちます。既存の5秒設定・10秒以上の動作・板の自動取得は維持します。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.182/4.mpp",
+  "created_at": "2026-12-28T10:36:08",
+  "description": "Morpheでスレの自動更新パッチを適用すると、設定値の先頭のバックスラッシュでNumberFormatExceptionが発生する問題を修正。1〜5秒の選択肢と従来の更新間隔を維持します。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.183/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.182",
-  "version": "1.4.182"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.183",
+  "version": "1.4.183"
 }
