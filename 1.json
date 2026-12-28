@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T23:29:24",
-  "description": "Morphe用。「チャットのリプレイを先頭に表示」で、動画下の横スワイプ枠からチャンネルの入会案内を削除。チャット（リプレイ含む）→ コメント → Gemini（質問する）の順で表示し、提供されていない項目は詰めます。YouTube 21.40.166は実機未確認です。",
+  "created_at": "2026-12-28T10:58:12",
+  "description": "Morphe用。microGでDVRに切り替わった後も、配信日時と経過時間を表示します。シークバーを横幅いっぱいに広げ、最新位置に戻されたときの待ち時間と連続再生時の途切れを軽減。YouTube 21.40.166は実機未確認です。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.119"
+  "version": "1.0.0-dev.79-watch.120"
 }
