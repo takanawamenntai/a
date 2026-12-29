@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T03:40:12",
-  "description": "「ChMateからパッチを更新」を追加。メニューの「パッチ更新」で適用中の版・最新版・変更点を確認できます。更新時はMorphe Managerでソースを更新し、ChMateに戻って「この ChMate を再パッチ」を押してください。初回はManagerの「設定 → パッチャー → 外部トリガーを許可」をオンにしてください。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.187/4.mpp",
+  "created_at": "2026-12-29T04:11:53",
+  "description": "「更新時に開いているタブを引き継ぐ」を追加。左右のタブの順序、選択位置、操作中の側を保存し、上書き更新後の初回起動で復元します。ChMateの「パッチ更新」からManagerを開く前にも保存します。初回導入時はChMate本体の保存状態を使用し、次回の更新から追加の控えが有効になります。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.188/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.187",
-  "version": "1.4.187"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.188",
+  "version": "1.4.188"
 }
