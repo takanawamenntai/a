@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '4.json'
+      - '.github/workflows/chmate-module.yml'
       - 'chmate-restore-tabs/*/module.gz'
       - 'chmate-restore-tabs/*/module.json'
   workflow_dispatch:
@@ -34,7 +35,13 @@ jobs:
           def api(path, *options):
               return subprocess.check_output(['gh','api','--hostname','github.com',repo+path,*options])
           def file(path, commit):
-              return api('contents/'+path+'?ref='+commit, '-H', 'Accept: application/vnd.github.raw+json')
+              # Keep gh on its JSON path. Binary raw output can trigger a UTF-8
+              # transform in the CLI, so decode the API's Base64 ourselves.
+              entry = json.loads(api('contents/'+path+'?ref='+commit))
+              if entry.get('encoding') != 'base64':
+                  entry = json.loads(api('git/blobs/'+entry['sha']))
+              require(entry['encoding']=='base64','Expected base64 file bytes')
+              return base64.b64decode(''.join(entry['content'].split()),validate=True)
           def require(ok, reason):
               if not ok:
                   raise SystemExit(reason)
@@ -76,5 +83,16 @@ jobs:
                   entry['commit']['message'] == message, 'Incorrect or superseded receipt')
           require(file(path,sha) == (message+'\n').encode() and
                   file(folder+'module.gz',sha) == blob, 'Release changed during publication')
+          # Verify the immutable endpoint used by the app without credentials.
+          import urllib.request
+          url='https://raw.githubusercontent.com/takanawamenntai/a/'+sha+'/'+folder+'module.gz'
+          for attempt in range(5):
+              try:
+                  with urllib.request.urlopen(url,timeout=15) as response:
+                      require(response.geturl()==url and response.read(limit+1)==blob,'Unexpected download bytes')
+                  break
+              except OSError:
+                  if attempt==4: raise
+                  time.sleep(5)
           print('Verified ChMate module', version, digest, 'at', sha)
           PY
