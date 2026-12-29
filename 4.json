@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-28T12:43:59",
-  "description": "本文のサムネイルは通信前に保存画像を確認して自動復旧。速い横フリックで画像を切り替え、通常のドラッグで位置を移動します。履歴にHolodex配信一覧を追加。レスのIDは投稿日、ワッチョイは月曜始まりの週で同じ板の保存レスを検索できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.185/4.mpp",
+  "created_at": "2026-12-29T01:45:23",
+  "description": "履歴のHolodex配信一覧をにじさんじ限定にしました。配信中・配信予定・アーカイブの全ページが対象です。登録済みのAPIキーを引き継ぎ、所属の入力欄を削除しました。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.186/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.185",
-  "version": "1.4.185"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.186",
+  "version": "1.4.186"
 }
