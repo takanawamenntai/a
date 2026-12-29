@@ -1,0 +1,80 @@
+name: Verify ChMate module release
+on:
+  push:
+    branches: [main]
+    paths:
+      - '4.json'
+      - 'chmate-restore-tabs/*/module.gz'
+      - 'chmate-restore-tabs/*/module.json'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: chmate-module-receipt
+  cancel-in-progress: false
+jobs:
+  receipt:
+    if: github.repository == 'takanawamenntai/a' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # No checkout. Read exact release bytes and never run repository or downloaded code.
+      - name: Check the published DEX and request a GitHub-signed receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import base64, gzip, hashlib, io, json, os, re, subprocess, time
+          repo = 'repos/takanawamenntai/a/'
+          revision = os.environ['GITHUB_SHA']
+          limit = 5 * 1024 * 1024
+          bot = 41898282
+          def api(path, *options):
+              return subprocess.check_output(['gh','api','--hostname','github.com',repo+path,*options])
+          def file(path, commit):
+              return api('contents/'+path+'?ref='+commit, '-H', 'Accept: application/vnd.github.raw+json')
+          def require(ok, reason):
+              if not ok:
+                  raise SystemExit(reason)
+          version = json.loads(file('4.json', revision))['version']
+          require(re.fullmatch(r'(?:0|[1-9][0-9]{0,5})(?:[.](?:0|[1-9][0-9]{0,5})){2}',version),'Bad version')
+          folder = 'chmate-restore-tabs/'+version+'/'
+          meta = json.loads(file(folder+'module.json', revision))
+          abi = meta['abi']
+          require(meta['version'] == version and re.fullmatch('[0-9a-f]{64}',abi),'Bad ABI or version')
+          blob = file(folder+'module.gz', revision)
+          require(type(meta['size']) is int and 0 < len(blob) == meta['size'] <= limit, 'Bad compressed length')
+          digest = hashlib.sha256(blob).hexdigest()
+          require(digest == meta['sha256'], 'Wrong module hash')
+          with gzip.GzipFile(fileobj=io.BytesIO(blob)) as stream:
+              dex = stream.read(limit+1)
+          require(112 <= len(dex) <= limit and dex[:4] == b'dex\n' and
+                  int.from_bytes(dex[32:36],'little') == len(dex), 'Bad decompressed DEX')
+          path = folder+'module.receipt'
+          message = f'ChMate module v1 {version} {abi} {len(blob)} {digest}'
+          history = json.loads(api('commits?sha=main&path='+path+'&per_page=1'))
+          if history:
+              # Versions are immutable. Reruns validate an existing receipt.
+              sha = history[0]['sha']
+          else:
+              require(json.loads(api('git/ref/heads/main'))['object']['sha'] == revision, 'main changed; rerun at HEAD')
+              # Omitting author, committer and signature lets GitHub sign for the Actions app.
+              payload = base64.b64encode((message+'\n').encode()).decode()
+              sha = json.loads(api('contents/'+path,'-X','PUT','-f','branch=main',
+                                   '-f','message='+message,'-f','content='+payload))['commit']['sha']
+          for attempt in range(8):
+              entry = json.loads(api('commits/'+sha))
+              proof = entry['commit']['verification']
+              if proof['verified'] is True and proof['reason'] == 'valid':
+                  break
+              time.sleep(3)
+          else:
+              raise SystemExit('GitHub did not verify the bot signature')
+          require(entry['author']['id'] == entry['committer']['id'] == bot and
+                  entry['commit']['message'] == message, 'Incorrect or superseded receipt')
+          require(file(path,sha) == (message+'\n').encode() and
+                  file(folder+'module.gz',sha) == blob, 'Release changed during publication')
+          print('Verified ChMate module', version, digest, 'at', sha)
+          PY
