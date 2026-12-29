@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T12:06:17",
-  "description": "複数画像の切り替えに必要なスワイプの速さを従来の6割に調整。動き始めに少し斜めになったり、途中から加速したりしても切り替えやすくしました。191 devの標準ビューアで複数の静止画を上下に送れない問題も修正。ゆっくりドラッグすると引き続き位置を調整できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.190/4.mpp",
+  "created_at": "2026-12-29T14:20:44",
+  "description": "「パッチ更新」に端末内更新を追加。初回はManagerで「ChMateからパッチを更新」を有効にして再パッチしてください。以後、対応する更新はこの端末でAPKを作成し、署名とパッケージ名を照合してAndroidの更新画面を開きます。「署名キーの設定」からMorphe.p12をAndroid Keystoreに登録するか、更新ごとにファイルを選択できます。キーは外部に送信しません。本体側に変更がある場合はManagerを使用してください。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.191/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.190",
-  "version": "1.4.190"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.191",
+  "version": "1.4.191"
 }
