@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T04:11:53",
-  "description": "「更新時に開いているタブを引き継ぐ」を追加。左右のタブの順序、選択位置、操作中の側を保存し、上書き更新後の初回起動で復元します。ChMateの「パッチ更新」からManagerを開く前にも保存します。初回導入時はChMate本体の保存状態を使用し、次回の更新から追加の控えが有効になります。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.188/4.mpp",
+  "created_at": "2026-12-29T04:26:57",
+  "description": "機種変更用の「開いているタブをバックアップ・復元」を追加。ChMate標準の「バックアップと復元」で作成したZIPに板・スレの順番と選択位置を保存し、新端末の復元画面で選べます。Haiagaru設定の「バックアップ・機種変更」ではタブだけの保存・復元にも対応。両端末でこのパッチを有効にしてください。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.189/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.188",
-  "version": "1.4.188"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.189",
+  "version": "1.4.189"
 }
