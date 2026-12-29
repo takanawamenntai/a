@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T04:26:57",
-  "description": "機種変更用の「開いているタブをバックアップ・復元」を追加。ChMate標準の「バックアップと復元」で作成したZIPに板・スレの順番と選択位置を保存し、新端末の復元画面で選べます。Haiagaru設定の「バックアップ・機種変更」ではタブだけの保存・復元にも対応。両端末でこのパッチを有効にしてください。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.189/4.mpp",
+  "created_at": "2026-12-29T12:06:17",
+  "description": "複数画像の切り替えに必要なスワイプの速さを従来の6割に調整。動き始めに少し斜めになったり、途中から加速したりしても切り替えやすくしました。191 devの標準ビューアで複数の静止画を上下に送れない問題も修正。ゆっくりドラッグすると引き続き位置を調整できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.190/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.189",
-  "version": "1.4.189"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.190",
+  "version": "1.4.190"
 }
