@@ -79,7 +79,8 @@ jobs:
               time.sleep(3)
           else:
               raise SystemExit('GitHub did not verify the bot signature')
-          require(entry['author']['id'] == entry['committer']['id'] == bot and
+          require(entry['author']['id'] == bot and entry['author']['login'] == 'github-actions[bot]' and
+                  entry['committer']['id'] == 19864447 and entry['committer']['login'] == 'web-flow' and
                   entry['commit']['message'] == message, 'Incorrect or superseded receipt')
           require(file(path,sha) == (message+'\n').encode() and
                   file(folder+'module.gz',sha) == blob, 'Release changed during publication')
