@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T16:32:26",
-  "description": "1.4.192の配布元確認を修正。1.4.192を含む旧版からの初回はManagerで「ChMateからパッチを更新」を有効にして再パッチしてください。以後、対応する更新は「パッチ更新」→「追加機能だけ更新」→ChMateを再起動。署名キーの取り出しやAPKの再インストールは不要です。画像スワイプ・アルバム、動画キャッシュ再生、板の自動取得、タブの選択・引き継ぎ、既読・ツリー、配信一覧、ID・ワッチョイ履歴などに対応。更新後に前の版に戻せます。本体に変更がある場合は再パッチが必要です。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.193/4.mpp",
+  "created_at": "2027-01-01T00:32:56",
+  "description": "X（Twitter）のGIF動画で、再生方式が切り替わった後もタップで操作ボタンを表示し、小窓を移動できるように修正。同じGIFの二重起動を抑え、通常動画とループ設定を分離しました。1.4.193で「ChMateからパッチを更新」と「動画ポップアップの操作を拡張」を有効にしている場合は、ChMateの「パッチ更新」→「追加機能だけ更新」→再起動で反映。1.4.192以前はManagerで再パッチしてください。Haiagaruの動画専用ビューアも有効にしてください。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.194/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.193",
-  "version": "1.4.193"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.194",
+  "version": "1.4.194"
 }
