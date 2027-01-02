@@ -1,8 +1,8 @@
 {
-  "created_at": "2027-01-02T13:08:29",
-  "description": "「ワッチョイの色分け」をマーカー表示に変更。6d- などの一致部分だけを色付きの背景と濃い文字で表示します。登録済みの文字列と色の割り当てはそのままです。設定一覧と編集プレビューにも反映します。1.4.197で色分けとパッチ更新を有効にしている場合は「パッチ更新」→「追加機能だけ更新」→「ChMateを再起動」で反映できます。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.198/4.mpp",
+  "created_at": "2027-01-02T13:25:28",
+  "description": "アプリ・スレメニューの追加項目を「追加機能」に集約。ID・ワッチョイをタップすると、従来の履歴の上に同じ板の別スレの保存済みレスを古い順で追加します。IDは投稿日、ワッチョイは月曜始まりの同じ週が対象です。過去レスのツリーは元スレで開きます。今回はMorphe Managerで「ID・ワッチョイの期間別レス一覧」を有効にして再パッチしてください。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.199/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.198",
-  "version": "1.4.198"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.199",
+  "version": "1.4.199"
 }
