@@ -1,8 +1,8 @@
 {
-  "created_at": "2027-01-02T13:25:28",
-  "description": "アプリ・スレメニューの追加項目を「追加機能」に集約。ID・ワッチョイをタップすると、従来の履歴の上に同じ板の別スレの保存済みレスを古い順で追加します。IDは投稿日、ワッチョイは月曜始まりの同じ週が対象です。過去レスのツリーは元スレで開きます。今回はMorphe Managerで「ID・ワッチョイの期間別レス一覧」を有効にして再パッチしてください。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.199/4.mpp",
+  "created_at": "2027-01-02T14:59:28",
+  "description": "ID・ワッチョイの履歴を開くと、タップしたレスが見える位置に表示します。今のスレを先に表示し、別スレの履歴は上にまとめて追加します。スクロール中は追加を待ち、読んでいる位置を保ちます。履歴を開くアニメーションと不要な再計測を省きました。本体パッチ1.4.199で対象機能を有効にしている場合は「追加機能だけ更新」で反映できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.200/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.199",
-  "version": "1.4.199"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.200",
+  "version": "1.4.200"
 }
