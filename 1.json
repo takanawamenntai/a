@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-28T10:58:12",
-  "description": "Morphe用。microGでDVRに切り替わった後も、配信日時と経過時間を表示します。シークバーを横幅いっぱいに広げ、最新位置に戻されたときの待ち時間と連続再生時の途切れを軽減。YouTube 21.40.166は実機未確認です。",
+  "created_at": "2027-01-02T13:32:07",
+  "description": "Morphe用。microGでライブ再開時に最新へ飛んだ場合、停止位置または停止中に最後に選んだ位置へ戻します。DVR画面では左右のダブルタップで5秒ずつ移動でき、直近の映像を巻き戻しに再利用します。YouTube 21.40.166は実機未確認です。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/1.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.120"
+  "version": "1.0.0-dev.79-watch.121"
 }

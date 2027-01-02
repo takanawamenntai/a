@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-28T10:58:12",
-  "description": "RVX/anddea用。共有ライブラリをwatch.120に更新しました。今回のDVR再生と時計の変更はMorpheのmicroG再生向けです。RVXのパッチ項目はwatch.119と同じです。",
+  "created_at": "2027-01-02T13:32:07",
+  "description": "RVX/anddea用。共有ライブラリをwatch.121に更新しました。今回のDVR修正はMorpheのmicroG再生向けです。RVXのパッチ項目はwatch.120と同じです。",
   "download_url": "https://github.com/takanawamenntai/a/releases/download/x/2.mpp",
   "signature_download_url": "",
   "page_url": "https://github.com/takanawamenntai/a/releases/tag/x",
-  "version": "1.0.0-dev.79-watch.120"
+  "version": "1.0.0-dev.79-watch.121"
 }
