@@ -1,8 +1,8 @@
 {
-  "created_at": "2027-01-01T01:44:59",
-  "description": "X（Twitter）のGIF動画を通常のMP4と同じ小窓で再生します。GIF動画は無音・ループON、通常の動画はループOFFで開始します。再生中にループを切り替えても次の動画には引き継ぎません。端末の標準再生が失敗した場合も、対応する環境では小窓のまま再試行します。1.4.193／1.4.194で「ChMateからパッチを更新」と「動画ポップアップの操作を拡張」を有効にしている場合は「パッチ更新」→「追加機能だけ更新」→再起動で反映できます。それ以前の版はManagerで再パッチしてください。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.195/4.mpp",
+  "created_at": "2027-01-02T01:26:46",
+  "description": "期間NGの表示名を反映し、ID・ワッチョイ・正規表現ごとに非表示と連鎖を選べるようにしました。標準のレス履歴に同じ板の保存済み別スレの投稿を追加し、レスをタップすると元のスレの返信ツリーを開きます。IDは投稿日、ワッチョイは月曜始まりの週が対象です。今回はMorphe Managerで再パッチしてください。「あぼーんの理由を表示」と「ID・ワッチョイの期間別レス一覧」を有効にしてください。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.196/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.195",
-  "version": "1.4.195"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.196",
+  "version": "1.4.196"
 }
