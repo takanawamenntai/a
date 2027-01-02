@@ -1,8 +1,8 @@
 {
-  "created_at": "2027-01-02T09:39:15",
-  "description": "新パッチ「ワッチョイの色分け」を追加。初回は「6d-」がオレンジです。スレのメニューから文字列を追加・編集・削除できます。英字の大文字と小文字を区別し、一致部分だけに未使用の色を割り当てます。色は手動でも変更できます。今回はMorphe Managerで「ワッチョイの色分け」を有効にして再パッチしてください。",
-  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.197/4.mpp",
+  "created_at": "2027-01-02T13:08:29",
+  "description": "「ワッチョイの色分け」をマーカー表示に変更。6d- などの一致部分だけを色付きの背景と濃い文字で表示します。登録済みの文字列と色の割り当てはそのままです。設定一覧と編集プレビューにも反映します。1.4.197で色分けとパッチ更新を有効にしている場合は「パッチ更新」→「追加機能だけ更新」→「ChMateを再起動」で反映できます。",
+  "download_url": "https://raw.githubusercontent.com/takanawamenntai/a/refs/heads/main/chmate-restore-tabs/1.4.198/4.mpp",
   "signature_download_url": "",
-  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.197",
-  "version": "1.4.197"
+  "page_url": "https://github.com/takanawamenntai/a/tree/main/chmate-restore-tabs/1.4.198",
+  "version": "1.4.198"
 }
